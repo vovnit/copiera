@@ -1,0 +1,2 @@
+# copiera
+Clipboard manager
