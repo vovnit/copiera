@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.vovnit.Copiera</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-or-later</project_license>
+  <name>Copiera</name>
+  <summary>Clipboard history, snippets and protected secrets</summary>
+  <summary xml:lang="fr">Historique du presse-papiers, extraits et secrets protégés</summary>
+  <summary xml:lang="ru">История буфера обмена, шаблоны и защищённые секреты</summary>
+  <developer id="io.github.vovnit">
+    <name>vovnit</name>
+  </developer>
+  <description>
+    <p>
+      Copiera remembers what you copy and brings it back with one shortcut. Press Ctrl+Shift+V,
+      type a few letters and press Enter to paste.
+    </p>
+    <p xml:lang="fr">
+      Copiera retient ce que vous copiez et vous le rend avec un seul raccourci. Appuyez sur
+      Ctrl+Maj+V, tapez quelques lettres et appuyez sur Entrée pour coller.
+    </p>
+    <p xml:lang="ru">
+      Copiera запоминает всё, что вы копируете, и возвращает это одним сочетанием клавиш. Нажмите
+      Ctrl+Shift+V, введите несколько букв и нажмите Enter, чтобы вставить.
+    </p>
+    <ul>
+      <li>Cards for text, links, code, colors, images and files, with filters for each</li>
+      <li xml:lang="fr">Des cartes pour le texte, les liens, le code, les couleurs, les images et les fichiers, avec un filtre pour chacun</li>
+      <li xml:lang="ru">Карточки для текста, ссылок, кода, цветов, изображений и файлов с фильтром для каждого типа</li>
+      <li>Passwords, API keys, card and bank numbers are detected, hidden and encrypted with your passcode</li>
+      <li xml:lang="fr">Les mots de passe, clés d’API, numéros de carte et de compte bancaire sont détectés, masqués et chiffrés avec votre code d’accès</li>
+      <li xml:lang="ru">Пароли, API-ключи, номера карт и банковских счетов распознаются, скрываются и шифруются вашим код-паролем</li>
+      <li>Items from password managers are never saved</li>
+      <li xml:lang="fr">Les éléments copiés depuis les gestionnaires de mots de passe ne sont jamais enregistrés</li>
+      <li xml:lang="ru">Скопированное из менеджеров паролей никогда не сохраняется</li>
+      <li>Reusable snippets with date, time and clipboard placeholders</li>
+      <li xml:lang="fr">Des extraits réutilisables avec des variables pour la date, l’heure et le presse-papiers</li>
+      <li xml:lang="ru">Шаблоны текста с подстановкой даты, времени и содержимого буфера обмена</li>
+      <li>End-to-end encrypted sync through WebDAV (Nextcloud and others) or any synced folder</li>
+      <li xml:lang="fr">Une synchronisation chiffrée de bout en bout via WebDAV (Nextcloud et d’autres) ou n’importe quel dossier synchronisé</li>
+      <li xml:lang="ru">Синхронизация со сквозным шифрованием через WebDAV (Nextcloud и другие) или любую синхронизируемую папку</li>
+      <li>Works with your phone and other computers running Copiera</li>
+      <li xml:lang="fr">Fonctionne avec votre téléphone et vos autres ordinateurs équipés de Copiera</li>
+      <li xml:lang="ru">Работает с телефоном и другими компьютерами, на которых установлена Copiera</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.vovnit.Copiera.desktop</launchable>
+  <provides>
+    <binary>copiera</binary>
+  </provides>
+  <url type="homepage">https://github.com/vovnit/copiera</url>
+  <url type="bugtracker">https://github.com/vovnit/copiera/issues</url>
+  <url type="vcs-browser">https://github.com/vovnit/copiera</url>
+  <content_rating type="oars-1.1"/>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">720</display_length>
+  </requires>
+  <branding>
+    <color type="primary" scheme_preference="light">#a7d3f9</color>
+    <color type="primary" scheme_preference="dark">#1c4a74</color>
+  </branding>
+  <releases>
+    <release version="0.1.0" date="2026-12-13">
+      <description>
+        <p>First preview.</p>
+      </description>
+    </release>
+  </releases>
+</component>

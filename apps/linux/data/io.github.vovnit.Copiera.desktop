@@ -1,0 +1,31 @@
+[Desktop Entry]
+Type=Application
+Name=Copiera
+GenericName=Clipboard Manager
+GenericName[fr]=Gestionnaire de presse-papiers
+GenericName[ru]=Менеджер буфера обмена
+Comment=Clipboard history, snippets and protected secrets
+Comment[fr]=Historique du presse-papiers, extraits et secrets protégés
+Comment[ru]=История буфера обмена, шаблоны и защищённые секреты
+Exec=copiera
+Icon=io.github.vovnit.Copiera
+Terminal=false
+Categories=GTK;GNOME;Utility;
+Keywords=clipboard;history;paste;copy;snippets;
+Keywords[fr]=presse-papiers;historique;coller;copier;extraits;clipboard;
+Keywords[ru]=буфер обмена;история;вставить;копировать;шаблоны;clipboard;
+StartupNotify=true
+SingleMainWindow=true
+Actions=toggle;preferences;
+
+[Desktop Action toggle]
+Name=Show Clipboard History
+Name[fr]=Afficher l’historique du presse-papiers
+Name[ru]=Показать историю буфера обмена
+Exec=copiera --toggle
+
+[Desktop Action preferences]
+Name=Preferences
+Name[fr]=Paramètres
+Name[ru]=Настройки
+Exec=copiera --preferences

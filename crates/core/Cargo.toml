@@ -1,0 +1,37 @@
+[package]
+name = "copiera-core"
+description = "Platform-independent clipboard history engine: classification, sensitive-data detection, storage, vault crypto and sync."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[features]
+default = ["webdav"]
+webdav = ["dep:ureq", "dep:quick-xml"]
+
+[dependencies]
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+regex.workspace = true
+url.workspace = true
+uuid.workspace = true
+base64.workspace = true
+hex.workspace = true
+log.workspace = true
+argon2.workspace = true
+chacha20poly1305.workspace = true
+x25519-dalek.workspace = true
+hkdf.workspace = true
+sha2.workspace = true
+getrandom.workspace = true
+zeroize.workspace = true
+ureq = { workspace = true, optional = true }
+quick-xml = { workspace = true, optional = true }
+
+[dev-dependencies]
+tempfile.workspace = true

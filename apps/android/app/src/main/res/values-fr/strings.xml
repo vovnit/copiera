@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Capture from other apps -->
+    <string name="save_to_copiera">Enregistrer dans Copiera</string>
+    <string name="tile_label">Enregistrer le presse-papiers</string>
+    <string name="saved_to_copiera">Enregistré dans Copiera</string>
+    <string name="nothing_to_save">Rien à enregistrer</string>
+
+    <!-- Navigation -->
+    <string name="tab_history">Historique</string>
+    <string name="tab_snippets">Extraits</string>
+    <string name="tab_settings">Paramètres</string>
+
+    <!-- History -->
+    <string name="search_history">Rechercher dans l’historique</string>
+    <string name="clear_search">Effacer la recherche</string>
+    <string name="filter_all">Tout</string>
+    <string name="filter_pinned">Épinglés</string>
+    <string name="filter_text">Texte</string>
+    <string name="filter_links">Liens</string>
+    <string name="filter_code">Code</string>
+    <string name="filter_images">Images</string>
+    <string name="filter_files">Fichiers</string>
+    <string name="filter_colors">Couleurs</string>
+    <string name="filter_sensitive">Sensibles</string>
+    <string name="tip_title">Enregistrer ce que vous copiez</string>
+    <string name="tip_body">Android ne laisse que l’application utilisée lire le presse-papiers : Copiera l’enregistre donc à chaque ouverture. Depuis les autres applications, utilisez Partager ou le menu de sélection de texte (Enregistrer dans Copiera), ou ajoutez le bouton Enregistrer le presse-papiers aux Réglages rapides.</string>
+    <string name="got_it">OK</string>
+    <string name="add_tile">Ajouter aux Réglages rapides</string>
+    <string name="add_tile_summary">Enregistrer le presse-papiers depuis n’importe où en deux gestes</string>
+    <string name="empty_history_title">Rien de copié pour l’instant</string>
+    <string name="empty_history_body">Copiez quelque chose, puis revenez. Les images, liens et textes partagés avec Copiera apparaissent aussi ici.</string>
+    <string name="no_results">Aucun élément correspondant</string>
+    <string name="copied">Copié</string>
+    <string name="pinned">Épinglé</string>
+    <string name="locked_hint">Déverrouillez pour copier</string>
+    <string name="more_actions">Plus d’actions</string>
+    <string name="close">Fermer</string>
+
+    <!-- Card actions -->
+    <string name="action_copy">Copier</string>
+    <string name="action_copy_plain">Copier en texte brut</string>
+    <string name="action_view">Afficher</string>
+    <string name="action_reveal">Révéler</string>
+    <string name="action_share">Partager</string>
+    <string name="action_pin">Épingler</string>
+    <string name="action_unpin">Désépingler</string>
+    <string name="action_save_snippet">Enregistrer comme extrait</string>
+    <string name="action_mark_sensitive">Marquer comme sensible</string>
+    <string name="action_not_sensitive">Non sensible</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_edit">Modifier</string>
+
+    <!-- Categories -->
+    <string name="category_text">Texte</string>
+    <string name="category_link">Lien</string>
+    <string name="category_code">Code</string>
+    <string name="category_color">Couleur</string>
+    <string name="category_email">E-mail</string>
+    <string name="category_phone">Téléphone</string>
+    <string name="category_image">Image</string>
+    <string name="category_file">Fichier</string>
+
+    <!-- Sensitive kinds -->
+    <string name="sensitive_concealed">Masqué par l’application</string>
+    <string name="sensitive_password">Mot de passe</string>
+    <string name="sensitive_card">Carte de paiement</string>
+    <string name="sensitive_iban">Compte bancaire</string>
+    <string name="sensitive_private_key">Clé privée</string>
+    <string name="sensitive_token">Jeton d’API</string>
+    <string name="sensitive_jwt">Jeton d’accès</string>
+    <string name="sensitive_credentials">Identifiants</string>
+    <string name="sensitive_user">Sensible</string>
+
+    <!-- Snippets -->
+    <string name="new_snippet">Nouvel extrait</string>
+    <string name="edit_snippet">Modifier l’extrait</string>
+    <string name="snippet_title">Titre</string>
+    <string name="snippet_body">Texte</string>
+    <string name="snippet_keyword">Mot-clé (facultatif)</string>
+    <string name="snippet_placeholders">Le texte peut contenir {{date}}, {{time}} et {{clipboard}}</string>
+    <string name="snippet_saved">Enregistré comme extrait</string>
+    <string name="empty_snippets_title">Aucun extrait</string>
+    <string name="empty_snippets_body">Gardez ici les textes que vous collez souvent : adresses, réponses, modèles. Touchez-en un pour le copier.</string>
+
+    <!-- Settings -->
+    <string name="section_capture">Enregistrement</string>
+    <string name="section_history">Historique</string>
+    <string name="section_privacy">Confidentialité</string>
+    <string name="section_sync">Synchronisation</string>
+    <string name="section_about">À propos</string>
+    <string name="capture_on_open">Enregistrer le presse-papiers à l’ouverture</string>
+    <string name="capture_on_open_summary">Garde ce que vous avez copié chaque fois que Copiera passe au premier plan</string>
+    <string name="ignore_concealed">Ignorer le contenu masqué</string>
+    <string name="ignore_concealed_summary">Ne pas enregistrer ce que les gestionnaires de mots de passe et les applications bancaires marquent comme sensible</string>
+    <string name="keep_history">Conserver l’historique</string>
+    <string name="max_items">Nombre maximal d’éléments</string>
+    <string name="clear_history">Effacer l’historique</string>
+    <string name="clear_history_summary">Les éléments épinglés sont conservés</string>
+    <string name="clear_history_confirm">Effacer l’historique ?</string>
+    <string name="clear_history_body">Tous les éléments sauf les épinglés seront supprimés de cet appareil et des appareils synchronisés.</string>
+    <string name="clear">Effacer</string>
+    <string name="retention_day">1 jour</string>
+    <string name="retention_week">1 semaine</string>
+    <string name="retention_month">1 mois</string>
+    <string name="retention_three_months">3 mois</string>
+    <string name="retention_year">1 an</string>
+    <string name="retention_forever">Toujours</string>
+    <string name="unlimited">Illimité</string>
+    <string name="detect_sensitive">Détecter les contenus sensibles</string>
+    <string name="detect_sensitive_summary">Masquer les mots de passe, numéros de carte, clés et jetons</string>
+    <string name="set_up_passcode">Configurer un code d’accès</string>
+    <string name="set_up_passcode_summary">Chiffre les éléments sensibles ; il vous faudra ce code pour les voir</string>
+    <string name="passcode_setup_body">Les éléments sensibles sont chiffrés avec ce code. Utilisez au moins 6 caractères. Si vous l’oubliez, les éléments protégés ne pourront pas être récupérés.</string>
+    <string name="unprotected_ttl">Supprimer les éléments sensibles non protégés après</string>
+    <string name="change_passcode">Modifier le code d’accès</string>
+    <string name="lock_now">Verrouiller maintenant</string>
+    <string name="biometric_unlock">Déverrouiller avec la biométrie</string>
+    <string name="biometric_unlock_summary">Utiliser votre empreinte digitale ou votre visage au lieu du code d’accès</string>
+    <string name="biometric_enable_title">Activer le déverrouillage biométrique</string>
+    <string name="auto_lock">Verrouiller automatiquement après</string>
+    <string name="auto_lock_never">Seulement manuellement</string>
+    <string name="reset_passcode">Oublier le code d’accès</string>
+    <string name="reset_passcode_summary">Supprime les éléments protégés et retire le code d’accès</string>
+    <string name="reset_passcode_confirm">Oublier le code d’accès ?</string>
+    <string name="reset_passcode_body">Les éléments protégés seront définitivement supprimés. Les autres éléments restent.</string>
+    <string name="reset">Oublier</string>
+    <string name="current_passcode">Code d’accès actuel</string>
+    <string name="new_passcode">Nouveau code d’accès</string>
+    <string name="repeat_passcode">Répéter le code d’accès</string>
+    <string name="passcodes_differ">Les deux saisies ne correspondent pas</string>
+    <string name="passcode_offer_title">Protéger les éléments sensibles</string>
+    <string name="not_now">Plus tard</string>
+
+    <!-- Sync -->
+    <string name="sync_summary">L’historique et les extraits sont chiffrés sur cet appareil avant l’envoi. Utilisez la même phrase secrète de synchronisation sur chaque appareil.</string>
+    <string name="sync_off">Désactivée</string>
+    <string name="sync_webdav">WebDAV</string>
+    <string name="webdav_url">URL du dossier sur le serveur</string>
+    <string name="webdav_username">Nom d’utilisateur</string>
+    <string name="webdav_password">Mot de passe</string>
+    <string name="webdav_password_summary">Stocké dans le Keystore Android. Pour Nextcloud, utilisez un mot de passe d’application.</string>
+    <string name="sync_now">Synchroniser maintenant</string>
+    <string name="sync_images">Synchroniser les images</string>
+    <string name="sync_sensitive">Synchroniser les éléments sensibles</string>
+    <string name="sync_sensitive_summary">Ils restent chiffrés de bout en bout</string>
+    <string name="sync_syncing">Synchronisation…</string>
+    <string name="sync_needs_passphrase">Saisissez la phrase secrète de synchronisation pour continuer</string>
+    <string name="sync_failed">Échec de la synchronisation</string>
+    <string name="sync_last">Dernière synchronisation : %1$s</string>
+    <string name="disconnect">Déconnecter</string>
+    <string name="disconnect_confirm">Arrêter la synchronisation ?</string>
+    <string name="disconnect_body">Les éléments restent sur cet appareil et sur le serveur. La phrase secrète de synchronisation est retirée de cet appareil.</string>
+    <string name="passphrase">Phrase secrète de synchronisation</string>
+    <string name="passphrase_repeat">Répéter la phrase secrète</string>
+    <string name="passphrase_create">Créer une phrase secrète de synchronisation</string>
+    <string name="passphrase_create_body">Elle chiffre tout ce que Copiera envoie. Vous la saisirez sur vos autres appareils. Utilisez au moins 8 caractères ; elle ne peut pas être récupérée.</string>
+    <string name="passphrase_enter">Saisir la phrase secrète de synchronisation</string>
+    <string name="passphrase_enter_body">Ce serveur contient déjà des données Copiera. Saisissez la phrase secrète choisie sur votre autre appareil.</string>
+    <string name="continue_action">Continuer</string>
+    <string name="version">Version %1$s (moteur %2$s)</string>
+
+    <!-- Unlock -->
+    <string name="unlock_title">Déverrouiller les éléments sensibles</string>
+    <string name="unlock_body">Saisissez votre code d’accès Copiera.</string>
+    <string name="passcode">Code d’accès</string>
+    <string name="unlock">Déverrouiller</string>
+    <string name="use_passcode">Utiliser le code d’accès</string>
+    <string name="use_biometrics">Biométrie</string>
+
+    <!-- Common -->
+    <string name="save">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+
+    <!-- Errors -->
+    <string name="error_locked">Déverrouillez pour utiliser les éléments sensibles</string>
+    <string name="error_no_passcode">Configurez d’abord un code d’accès</string>
+    <string name="error_wrong_passcode">Code d’accès incorrect</string>
+    <string name="error_rate_limited">Trop de tentatives. Réessayez dans %1$d s.</string>
+    <string name="error_weak_passcode">Utilisez au moins 6 caractères</string>
+    <string name="error_wrong_sync_passphrase">Phrase secrète de synchronisation incorrecte</string>
+    <string name="error_sync_passphrase_required">Saisissez la phrase secrète de synchronisation</string>
+    <string name="error_sync_off">La synchronisation est désactivée</string>
+    <string name="error_network">Impossible de joindre le serveur : %1$s</string>
+    <string name="error_not_found">Cet élément n’existe plus</string>
+    <string name="error_biometric_reset">Le déverrouillage biométrique a été désactivé, car vos données biométriques ont changé. Utilisez votre code d’accès.</string>
+    <string name="error_input_shortcut">Utilisez une touche de modification avec le raccourci</string>
+    <string name="error_input_not_text">Seuls les éléments texte le permettent</string>
+    <string name="error_input_vault_set_up">Un code d’accès est déjà configuré</string>
+    <string name="error_input_empty_snippet">Saisissez le texte de l’extrait</string>
+    <string name="error_input_keyword_spaces">Les mots-clés ne peuvent pas contenir d’espaces</string>
+    <string name="error_input_keyword_taken">Le mot-clé « %1$s » est déjà utilisé par « %2$s »</string>
+    <string name="error_input_webdav_url">Saisissez une adresse de serveur qui commence par https://</string>
+    <string name="error_input_unsafe_path">Les données synchronisées sont endommagées</string>
+    <string name="error_input_secret_store">Impossible d’enregistrer le secret dans le Keystore Android</string>
+
+    <plurals name="passcode_offer_body">
+        <item quantity="one">Copiera a masqué un mot de passe ou une clé. Définissez un code d’accès pour garder ces éléments chiffrés ; sans code, ils sont supprimés après %1$d minute.</item>
+        <item quantity="many">Copiera a masqué un mot de passe ou une clé. Définissez un code d’accès pour garder ces éléments chiffrés ; sans code, ils sont supprimés après %1$d minutes.</item>
+        <item quantity="other">Copiera a masqué un mot de passe ou une clé. Définissez un code d’accès pour garder ces éléments chiffrés ; sans code, ils sont supprimés après %1$d minutes.</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="one">%1$d élément</item>
+        <item quantity="many">%1$d éléments</item>
+        <item quantity="other">%1$d éléments</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%1$d minute</item>
+        <item quantity="many">%1$d minutes</item>
+        <item quantity="other">%1$d minutes</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">%1$d heure</item>
+        <item quantity="many">%1$d heures</item>
+        <item quantity="other">%1$d heures</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%1$d jour</item>
+        <item quantity="many">%1$d jours</item>
+        <item quantity="other">%1$d jours</item>
+    </plurals>
+    <plurals name="more_files">
+        <item quantity="one">+%1$d autre</item>
+        <item quantity="many">+%1$d autres</item>
+        <item quantity="other">+%1$d autres</item>
+    </plurals>
+</resources>

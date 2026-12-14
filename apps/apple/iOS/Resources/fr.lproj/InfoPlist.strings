@@ -1,0 +1,3 @@
+"NSFaceIDUsageDescription" = "Déverrouillez les éléments sensibles du presse-papiers avec Face ID.";
+"NSLocationWhenInUseUsageDescription" = "Copiera utilise une position peu précise uniquement pour rester active en arrière-plan et remarquer les nouvelles copies. Votre position n’est jamais enregistrée ni envoyée.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Choisissez « Toujours » pour que Copiera continue de remarquer les nouvelles copies après un redémarrage. Votre position n’est jamais enregistrée ni envoyée.";

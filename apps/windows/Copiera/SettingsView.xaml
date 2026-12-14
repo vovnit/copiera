@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<UserControl
+    x:Class="Copiera.SettingsView"
+    x:ClassModifier="internal"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Copiera"
+    xmlns:core="using:Copiera.Core"
+    xmlns:tk="using:CommunityToolkit.WinUI.Controls">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="48" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- Title bar (content extends into it) -->
+        <Grid x:Name="TitleBarArea" Padding="16,0,0,0" ColumnSpacing="12">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Image Width="16" Height="16" VerticalAlignment="Center" Source="ms-appx:///Assets/TitleBarIcon.png" />
+            <TextBlock x:Uid="SettingsWindowTitle" Grid.Column="1" VerticalAlignment="Center" Style="{StaticResource CaptionTextBlockStyle}" />
+        </Grid>
+
+        <NavigationView
+            x:Name="Nav"
+            Grid.Row="1"
+            IsBackButtonVisible="Collapsed"
+            IsPaneToggleButtonVisible="False"
+            IsSettingsVisible="False"
+            OpenPaneLength="220"
+            PaneDisplayMode="Left"
+            SelectionChanged="OnNavigate">
+            <NavigationView.MenuItems>
+                <NavigationViewItem x:Uid="Nav_General" Tag="General">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE713;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Uid="Nav_History" Tag="History">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE81C;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Uid="Nav_Privacy" Tag="Privacy">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE72E;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Uid="Nav_Sync" Tag="Sync">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE895;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Uid="Nav_Snippets" Tag="Snippets">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE8C8;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+                <NavigationViewItem x:Uid="Nav_About" Tag="About">
+                    <NavigationViewItem.Icon><FontIcon Glyph="&#xE946;" /></NavigationViewItem.Icon>
+                </NavigationViewItem>
+            </NavigationView.MenuItems>
+
+            <ScrollViewer x:Name="Scroller" VerticalScrollBarVisibility="Auto">
+                <StackPanel MaxWidth="{StaticResource SettingsMaxWidth}" Padding="36,8,36,36" Spacing="4">
+                    <TextBlock x:Name="PageTitle" Margin="0,0,0,16" Style="{StaticResource TitleTextBlockStyle}" />
+
+                    <!-- ===== General ===== -->
+                    <StackPanel x:Name="GeneralPage" Spacing="4">
+                        <InfoBar x:Name="ShortcutError" x:Uid="ShortcutError" Severity="Warning" IsClosable="True" />
+                        <tk:SettingsCard x:Uid="Settings_Shortcut">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE765;" /></tk:SettingsCard.HeaderIcon>
+                            <Button MinWidth="120" Click="OnShortcutClick" Content="{x:Bind ViewModel.ShortcutLabel, Mode=OneWay}" />
+                        </tk:SettingsCard>
+                        <tk:SettingsCard x:Uid="Settings_PasteDirectly">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE77F;" /></tk:SettingsCard.HeaderIcon>
+                            <ToggleSwitch IsOn="{x:Bind ViewModel.PasteDirectly, Mode=TwoWay}" />
+                        </tk:SettingsCard>
+                        <tk:SettingsCard x:Uid="Settings_PastePlainText">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE8E9;" /></tk:SettingsCard.HeaderIcon>
+                            <ToggleSwitch IsOn="{x:Bind ViewModel.PastePlainText, Mode=TwoWay}" />
+                        </tk:SettingsCard>
+                        <tk:SettingsCard x:Uid="Settings_LaunchAtLogin">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE7E8;" /></tk:SettingsCard.HeaderIcon>
+                            <ToggleSwitch IsOn="{x:Bind ViewModel.LaunchAtLogin, Mode=OneWay}" Toggled="OnLaunchAtLoginToggled" />
+                        </tk:SettingsCard>
+                    </StackPanel>
+
+                    <!-- ===== History ===== -->
+                    <StackPanel x:Name="HistoryPage" Spacing="4" Visibility="Collapsed">
+                        <tk:SettingsCard x:Uid="Settings_Capture">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE81C;" /></tk:SettingsCard.HeaderIcon>
+                            <ToggleSwitch IsOn="{x:Bind ViewModel.CaptureEnabled, Mode=TwoWay}" />
+                        </tk:SettingsCard>
+                        <tk:SettingsCard x:Uid="Settings_Retention">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE823;" /></tk:SettingsCard.HeaderIcon>
+                            <ComboBox MinWidth="160" ItemsSource="{x:Bind ViewModel.RetentionOptions}" SelectedIndex="{x:Bind ViewModel.RetentionIndex, Mode=TwoWay}" />
+                        </tk:SettingsCard>
+                        <tk:SettingsCard x:Uid="Settings_MaxItems">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE8FD;" /></tk:SettingsCard.HeaderIcon>
+                            <ComboBox MinWidth="160" ItemsSource="{x:Bind ViewModel.MaxItemsOptions}" SelectedIndex="{x:Bind ViewModel.MaxItemsIndex, Mode=TwoWay}" />
+                        </tk:SettingsCard>
+                        <tk:SettingsCard x:Uid="Settings_MaxImage">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xEB9F;" /></tk:SettingsCard.HeaderIcon>
+                            <NumberBox Maximum="200" Minimum="1" SpinButtonPlacementMode="Compact" Value="{x:Bind ViewModel.MaxImageMb, Mode=TwoWay}" />
+                        </tk:SettingsCard>
+                        <tk:SettingsCard x:Uid="Settings_IgnoreConcealed">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE8D7;" /></tk:SettingsCard.HeaderIcon>
+                            <ToggleSwitch IsOn="{x:Bind ViewModel.IgnoreConcealed, Mode=TwoWay}" />
+                        </tk:SettingsCard>
+                        <tk:SettingsExpander x:Uid="Settings_ExcludedApps" ItemsSource="{x:Bind ViewModel.ExcludedApps}">
+                            <tk:SettingsExpander.HeaderIcon><FontIcon Glyph="&#xE71A;" /></tk:SettingsExpander.HeaderIcon>
+                            <tk:SettingsExpander.ItemTemplate>
+                                <DataTemplate x:DataType="x:String">
+                                    <tk:SettingsCard Header="{x:Bind}">
+                                        <Button x:Uid="RemoveButton" Click="OnRemoveApp" Tag="{x:Bind}" />
+                                    </tk:SettingsCard>
+                                </DataTemplate>
+                            </tk:SettingsExpander.ItemTemplate>
+                            <tk:SettingsExpander.ItemsFooter>
+                                <Grid Padding="58,8,16,12" ColumnSpacing="8">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <TextBox x:Name="NewApp" x:Uid="NewApp" KeyDown="OnNewAppKeyDown" />
+                                    <Button x:Uid="AddButton" Grid.Column="1" Click="OnAddApp" />
+                                </Grid>
+                            </tk:SettingsExpander.ItemsFooter>
+                        </tk:SettingsExpander>
+                        <tk:SettingsCard x:Uid="Settings_ClearHistory">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE74D;" /></tk:SettingsCard.HeaderIcon>
+                            <Button x:Uid="ClearButton" Click="OnClearHistory" />
+                        </tk:SettingsCard>
+                    </StackPanel>
+
+                    <!-- ===== Privacy ===== -->
+                    <StackPanel x:Name="PrivacyPage" Spacing="4" Visibility="Collapsed">
+                        <tk:SettingsCard x:Uid="Settings_DetectSensitive">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE7BA;" /></tk:SettingsCard.HeaderIcon>
+                            <ToggleSwitch IsOn="{x:Bind ViewModel.DetectSensitive, Mode=TwoWay}" />
+                        </tk:SettingsCard>
+                        <tk:SettingsCard x:Uid="Settings_Passcode">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE72E;" /></tk:SettingsCard.HeaderIcon>
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <Button x:Uid="LockButton" Click="OnLock" Visibility="{x:Bind local:Bind.Visible(ViewModel.IsUnlocked), Mode=OneWay}" />
+                                <Button x:Uid="ChangePasscodeButton" Click="OnChangePasscode" Visibility="{x:Bind local:Bind.Visible(ViewModel.HasPasscode), Mode=OneWay}" />
+                                <Button x:Uid="SetUpPasscodeButton" Click="OnSetUpPasscode" Style="{StaticResource AccentButtonStyle}" Visibility="{x:Bind local:Bind.Collapsed(ViewModel.HasPasscode), Mode=OneWay}" />
+                            </StackPanel>
+                        </tk:SettingsCard>
+                        <tk:SettingsCard x:Uid="Settings_Hello" Visibility="{x:Bind local:Bind.VisibleAll(ViewModel.DeviceUnlockAvailable, ViewModel.HasPasscode), Mode=OneWay}">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xEB68;" /></tk:SettingsCard.HeaderIcon>
+                            <ToggleSwitch IsOn="{x:Bind ViewModel.DeviceUnlockEnabled, Mode=OneWay}" Toggled="OnHelloToggled" />
+                        </tk:SettingsCard>
+                        <tk:SettingsCard x:Uid="Settings_AutoLock" IsEnabled="{x:Bind ViewModel.HasPasscode, Mode=OneWay}">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE823;" /></tk:SettingsCard.HeaderIcon>
+                            <ComboBox MinWidth="160" ItemsSource="{x:Bind ViewModel.AutoLockOptions}" SelectedIndex="{x:Bind ViewModel.AutoLockIndex, Mode=TwoWay}" />
+                        </tk:SettingsCard>
+                        <tk:SettingsCard x:Uid="Settings_UnprotectedTtl">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE916;" /></tk:SettingsCard.HeaderIcon>
+                            <ComboBox MinWidth="160" ItemsSource="{x:Bind ViewModel.UnprotectedTtlOptions}" SelectedIndex="{x:Bind ViewModel.UnprotectedTtlIndex, Mode=TwoWay}" />
+                        </tk:SettingsCard>
+                        <tk:SettingsCard x:Uid="Settings_ResetVault" Visibility="{x:Bind local:Bind.Visible(ViewModel.HasPasscode), Mode=OneWay}">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE72C;" /></tk:SettingsCard.HeaderIcon>
+                            <Button x:Uid="ResetButton" Click="OnResetVault" />
+                        </tk:SettingsCard>
+                    </StackPanel>
+
+                    <!-- ===== Sync ===== -->
+                    <StackPanel x:Name="SyncPage" Spacing="4" Visibility="Collapsed">
+                        <TextBlock x:Uid="Sync_Intro" Margin="0,0,0,12" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+                        <tk:SettingsCard x:Uid="Settings_SyncProvider">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE753;" /></tk:SettingsCard.HeaderIcon>
+                            <ComboBox x:Name="ProviderBox" MinWidth="160" SelectedIndex="{x:Bind ViewModel.ProviderIndex, Mode=TwoWay}" />
+                        </tk:SettingsCard>
+                        <StackPanel Spacing="4" Visibility="{x:Bind local:Bind.Visible(ViewModel.IsWebDav), Mode=OneWay}">
+                            <tk:SettingsCard x:Uid="Settings_WebDavUrl">
+                                <TextBox MinWidth="320" InputScope="Url" Text="{x:Bind ViewModel.WebDavUrl, Mode=TwoWay}" />
+                            </tk:SettingsCard>
+                            <tk:SettingsCard x:Uid="Settings_WebDavUser">
+                                <TextBox MinWidth="320" Text="{x:Bind ViewModel.WebDavUsername, Mode=TwoWay}" />
+                            </tk:SettingsCard>
+                            <tk:SettingsCard x:Uid="Settings_WebDavPassword">
+                                <PasswordBox x:Name="WebDavPassword" MinWidth="320" LostFocus="OnWebDavPasswordLostFocus" />
+                            </tk:SettingsCard>
+                        </StackPanel>
+                        <tk:SettingsCard x:Uid="Settings_SyncFolder" Description="{x:Bind ViewModel.FolderPath, Mode=OneWay}" Visibility="{x:Bind local:Bind.Visible(ViewModel.IsFolder), Mode=OneWay}">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE8B7;" /></tk:SettingsCard.HeaderIcon>
+                            <Button x:Uid="BrowseButton" Click="OnPickFolder" />
+                        </tk:SettingsCard>
+                        <StackPanel Spacing="4" Visibility="{x:Bind local:Bind.Visible(ViewModel.IsSyncOn), Mode=OneWay}">
+                            <tk:SettingsCard x:Uid="Settings_SyncImages">
+                                <ToggleSwitch IsOn="{x:Bind ViewModel.SyncImages, Mode=TwoWay}" />
+                            </tk:SettingsCard>
+                            <tk:SettingsCard x:Uid="Settings_SyncSensitive">
+                                <ToggleSwitch IsOn="{x:Bind ViewModel.SyncSensitive, Mode=TwoWay}" />
+                            </tk:SettingsCard>
+                            <tk:SettingsCard x:Uid="Settings_SyncInterval">
+                                <ComboBox MinWidth="160" ItemsSource="{x:Bind ViewModel.SyncIntervalOptions}" SelectedIndex="{x:Bind ViewModel.SyncIntervalIndex, Mode=TwoWay}" />
+                            </tk:SettingsCard>
+                            <tk:SettingsCard x:Uid="Settings_SyncNow" Description="{x:Bind ViewModel.SyncStatusText, Mode=OneWay}">
+                                <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE895;" /></tk:SettingsCard.HeaderIcon>
+                                <Button x:Uid="SyncNowButton" Click="OnSyncNow" Style="{StaticResource AccentButtonStyle}" />
+                            </tk:SettingsCard>
+                        </StackPanel>
+                    </StackPanel>
+
+                    <!-- ===== Snippets ===== -->
+                    <StackPanel x:Name="SnippetsPage" Spacing="4" Visibility="Collapsed">
+                        <Grid Margin="0,0,0,12" ColumnSpacing="12">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock x:Uid="Snippets_Intro" VerticalAlignment="Center" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+                            <Button x:Uid="NewSnippetButton" Grid.Column="1" Click="OnNewSnippet" Style="{StaticResource AccentButtonStyle}" />
+                        </Grid>
+                        <ItemsRepeater ItemsSource="{x:Bind ViewModel.Snippets}">
+                            <ItemsRepeater.Layout>
+                                <StackLayout Spacing="4" />
+                            </ItemsRepeater.Layout>
+                            <ItemsRepeater.ItemTemplate>
+                                <DataTemplate x:DataType="core:Snippet">
+                                    <tk:SettingsCard Click="OnEditSnippet" Description="{x:Bind local:Bind.FirstLine(Body)}" Header="{x:Bind Title}" IsClickEnabled="True" Tag="{x:Bind}">
+                                        <Button x:Uid="DeleteSnippetButton" Click="OnDeleteSnippet" Tag="{x:Bind}">
+                                            <FontIcon FontSize="14" Glyph="&#xE74D;" />
+                                        </Button>
+                                    </tk:SettingsCard>
+                                </DataTemplate>
+                            </ItemsRepeater.ItemTemplate>
+                        </ItemsRepeater>
+                    </StackPanel>
+
+                    <!-- ===== About ===== -->
+                    <StackPanel x:Name="AboutPage" Spacing="4" Visibility="Collapsed">
+                        <tk:SettingsCard x:Name="VersionCard" x:Uid="Settings_Version">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE946;" /></tk:SettingsCard.HeaderIcon>
+                        </tk:SettingsCard>
+                        <tk:SettingsCard x:Uid="Settings_Source" Click="OnOpenSource" IsClickEnabled="True">
+                            <tk:SettingsCard.HeaderIcon><FontIcon Glyph="&#xE943;" /></tk:SettingsCard.HeaderIcon>
+                            <tk:SettingsCard.ActionIcon><FontIcon Glyph="&#xE8A7;" /></tk:SettingsCard.ActionIcon>
+                        </tk:SettingsCard>
+                        <TextBlock x:Uid="About_Privacy" Margin="0,12,0,0" Foreground="{ThemeResource TextFillColorSecondaryBrush}" TextWrapping="Wrap" />
+                    </StackPanel>
+                </StackPanel>
+            </ScrollViewer>
+        </NavigationView>
+    </Grid>
+</UserControl>

@@ -1,0 +1,930 @@
+# French translation of Copiera's Linux app.
+# Generated from the strings marked with tr(), n_(), trn() and trc() in src/.
+msgid ""
+msgstr ""
+"Project-Id-Version: copiera-linux\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/card.rs:27 src/panel.rs:32
+msgid "Text"
+msgstr "Texte"
+
+#: src/card.rs:28
+msgid "Link"
+msgstr "Lien"
+
+#: src/card.rs:29 src/panel.rs:34
+msgid "Code"
+msgstr "Code"
+
+#: src/card.rs:30
+msgid "Color"
+msgstr "Couleur"
+
+#: src/card.rs:31
+msgid "Email"
+msgstr "E-mail"
+
+#: src/card.rs:32
+msgid "Phone number"
+msgstr "Numéro de téléphone"
+
+#: src/card.rs:33
+msgid "Image"
+msgstr "Image"
+
+#: src/card.rs:34
+msgid "File"
+msgstr "Fichier"
+
+#: src/card.rs:40
+msgid "Password"
+msgstr "Mot de passe"
+
+#: src/card.rs:41
+msgid "Possible password"
+msgstr "Mot de passe probable"
+
+#: src/card.rs:42
+msgid "Payment card"
+msgstr "Carte de paiement"
+
+#: src/card.rs:43
+msgid "Bank account"
+msgstr "Compte bancaire"
+
+#: src/card.rs:44
+msgid "Private key"
+msgstr "Clé privée"
+
+#: src/card.rs:45
+msgid "API token"
+msgstr "Jeton d’API"
+
+#: src/card.rs:46
+msgid "Access token"
+msgstr "Jeton d’accès"
+
+#: src/card.rs:47
+msgid "Credentials"
+msgstr "Identifiants"
+
+#. TRANSLATORS: the kind of a sensitive item, shown on its card, singular.
+#: src/card.rs:49
+msgctxt "item kind"
+msgid "Sensitive"
+msgstr "Sensible"
+
+#: src/card.rs:57
+msgid "now"
+msgstr "à l’instant"
+
+#. TRANSLATORS: short relative times on cards: minutes, hours, days and weeks ago.
+#: src/card.rs:59
+msgid "{n} min"
+msgstr "{n} min"
+
+#: src/card.rs:60
+msgid "{n} h"
+msgstr "{n} h"
+
+#: src/card.rs:61
+msgid "{n} d"
+msgstr "{n} j"
+
+#: src/card.rs:62
+msgid "{n} wk"
+msgstr "{n} sem."
+
+#: src/card.rs:129
+msgid "Locked — passcode required"
+msgstr "Verrouillé — code d’accès requis"
+
+#: src/card.rs:183
+msgid "+{n} more"
+msgid_plural "+{n} more"
+msgstr[0] "+{n} autre"
+msgstr[1] "+{n} autres"
+
+#: src/card.rs:201 src/card.rs:230
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} fichier"
+msgstr[1] "{n} fichiers"
+
+#: src/card.rs:202
+msgid "{n} character"
+msgid_plural "{n} characters"
+msgstr[0] "{n} caractère"
+msgstr[1] "{n} caractères"
+
+#: src/card.rs:225
+msgid "{kind}, hidden"
+msgstr "{kind}, contenu masqué"
+
+#: src/card.rs:227
+msgid "Image, {width} by {height} pixels"
+msgstr "Image de {width} sur {height} pixels"
+
+#: src/card.rs:231
+msgid "{category}: {preview}"
+msgstr "{category} : {preview}"
+
+#: src/card.rs:236
+msgid ", from {app}"
+msgstr ", depuis {app}"
+
+#: src/card.rs:237
+msgid ", pinned"
+msgstr ", épinglé"
+
+#: src/errors.rs:9
+msgid "This item no longer exists"
+msgstr "Cet élément n’existe plus"
+
+#: src/errors.rs:11
+msgid "Set up a passcode first"
+msgstr "Configurez d’abord un code d’accès"
+
+#: src/errors.rs:12
+msgid "Unlock sensitive items first"
+msgstr "Déverrouillez d’abord les éléments sensibles"
+
+#: src/errors.rs:13
+msgid "Wrong passcode"
+msgstr "Code d’accès incorrect"
+
+#: src/errors.rs:15
+msgid "Too many attempts. Try again in {n} second."
+msgid_plural "Too many attempts. Try again in {n} seconds."
+msgstr[0] "Trop de tentatives. Réessayez dans {n} seconde."
+msgstr[1] "Trop de tentatives. Réessayez dans {n} secondes."
+
+#: src/errors.rs:17
+msgid "Use at least 6 characters"
+msgstr "Utilisez au moins 6 caractères"
+
+#: src/errors.rs:18
+msgid "Sync is off"
+msgstr "La synchronisation est désactivée"
+
+#: src/errors.rs:19
+msgid "Enter your sync passphrase to continue"
+msgstr "Saisissez votre phrase secrète de synchronisation pour continuer"
+
+#: src/errors.rs:20
+msgid "Wrong sync passphrase"
+msgstr "Phrase secrète de synchronisation incorrecte"
+
+#: src/errors.rs:21
+msgid "Couldn’t reach the server: {reason}"
+msgstr "Impossible de joindre le serveur : {reason}"
+
+#: src/errors.rs:22
+msgid "Quick unlock was reset. Use your passcode."
+msgstr "Le déverrouillage rapide a été réinitialisé. Utilisez votre code d’accès."
+
+#: src/errors.rs:29
+msgid "Use Ctrl, Alt or Super with a key"
+msgstr "Utilisez Ctrl, Alt ou Super avec une touche"
+
+#: src/errors.rs:30
+msgid "Only text items can do this"
+msgstr "Seuls les éléments texte le permettent"
+
+#: src/errors.rs:31
+msgid "A passcode is already set up"
+msgstr "Un code d’accès est déjà configuré"
+
+#: src/errors.rs:32
+msgid "Enter the snippet text"
+msgstr "Saisissez le texte de l’extrait"
+
+#: src/errors.rs:33
+msgid "Keywords can’t contain spaces"
+msgstr "Les mots-clés ne peuvent pas contenir d’espaces"
+
+#: src/errors.rs:34
+msgid "The keyword “{keyword}” is already used by “{snippet}”"
+msgstr "Le mot-clé « {keyword} » est déjà utilisé par « {snippet} »"
+
+#: src/errors.rs:37
+msgid "Enter a server address that starts with https://"
+msgstr "Saisissez une adresse de serveur qui commence par https://"
+
+#: src/errors.rs:38
+msgid "The synced data is damaged"
+msgstr "Les données synchronisées sont endommagées"
+
+#: src/errors.rs:39
+msgid "The keyring couldn’t store the secret"
+msgstr "Le trousseau n’a pas pu stocker le secret"
+
+#: src/hotkey.rs:165
+msgid "Show clipboard history"
+msgstr "Afficher l’historique du presse-papiers"
+
+#: src/main.rs:89
+msgid "Show or hide the clipboard panel"
+msgstr "Afficher ou masquer le panneau du presse-papiers"
+
+#: src/main.rs:97
+msgid "Open preferences"
+msgstr "Ouvrir les paramètres"
+
+#: src/main.rs:105
+msgid "Start without showing the panel"
+msgstr "Démarrer sans afficher le panneau"
+
+#: src/panel.rs:30
+msgid "All"
+msgstr "Tout"
+
+#: src/panel.rs:31
+msgid "Pinned"
+msgstr "Épinglés"
+
+#: src/panel.rs:33
+msgid "Links"
+msgstr "Liens"
+
+#: src/panel.rs:35
+msgid "Images"
+msgstr "Images"
+
+#: src/panel.rs:36
+msgid "Files"
+msgstr "Fichiers"
+
+#: src/panel.rs:37
+msgid "Colors"
+msgstr "Couleurs"
+
+#: src/panel.rs:38
+msgid "Sensitive"
+msgstr "Sensibles"
+
+#: src/panel.rs:89
+msgid "Search clipboard history"
+msgstr "Rechercher dans l’historique"
+
+#: src/panel.rs:111 src/prefs.rs:263
+msgid "History"
+msgstr "Historique"
+
+#: src/panel.rs:116 src/prefs.rs:73 src/prefs.rs:822
+msgid "Snippets"
+msgstr "Extraits"
+
+#: src/panel.rs:123
+msgid "Preferences"
+msgstr "Paramètres"
+
+#: src/panel.rs:124
+msgid "Pause Capture"
+msgstr "Suspendre l’enregistrement"
+
+#: src/panel.rs:125
+msgid "Lock Vault"
+msgstr "Verrouiller les éléments sensibles"
+
+#: src/panel.rs:127
+msgid "Clear History…"
+msgstr "Effacer l’historique…"
+
+#: src/panel.rs:128
+msgid "Quit"
+msgstr "Quitter"
+
+#: src/panel.rs:133
+msgid "Menu"
+msgstr "Menu"
+
+#: src/panel.rs:160 src/panel.rs:349
+msgid "Nothing here yet"
+msgstr "Rien pour l’instant"
+
+#: src/panel.rs:161 src/panel.rs:353
+msgid "Copy something and it will appear here."
+msgstr "Copiez quelque chose et il apparaîtra ici."
+
+#: src/panel.rs:349
+msgid "No matches"
+msgstr "Aucun résultat"
+
+#: src/panel.rs:351
+msgid "Try another search or filter."
+msgstr "Essayez une autre recherche ou un autre filtre."
+
+#: src/panel.rs:446
+msgid "Unlock Sensitive Items"
+msgstr "Déverrouiller les éléments sensibles"
+
+#: src/panel.rs:447
+msgid "Enter your Copiera passcode to view or paste this item."
+msgstr "Saisissez votre code d’accès Copiera pour voir ou coller cet élément."
+
+#: src/panel.rs:452 src/panel.rs:596 src/prefs.rs:315 src/prefs.rs:478 src/prefs.rs:522 src/prefs.rs:723 src/prefs.rs:798 src/prefs.rs:986
+msgid "Cancel"
+msgstr "Annuler"
+
+#: src/panel.rs:452
+msgid "Unlock"
+msgstr "Déverrouiller"
+
+#: src/panel.rs:474
+msgid "Unlock failed"
+msgstr "Échec du déverrouillage"
+
+#: src/panel.rs:570
+msgid "Saved snippet “{title}”"
+msgstr "Extrait « {title} » enregistré"
+
+#: src/panel.rs:571
+msgid "Unlock the vault first"
+msgstr "Déverrouillez d’abord les éléments sensibles"
+
+#: src/panel.rs:582
+msgid "Vault locked"
+msgstr "Éléments sensibles verrouillés"
+
+#: src/panel.rs:592 src/prefs.rs:312
+msgid "Clear History?"
+msgstr "Effacer l’historique ?"
+
+#: src/panel.rs:593
+msgid "All items except pinned ones will be deleted on every synced device."
+msgstr "Tous les éléments sauf les épinglés seront supprimés sur chaque appareil synchronisé."
+
+#: src/panel.rs:596 src/prefs.rs:315
+msgid "Clear"
+msgstr "Effacer"
+
+#: src/panel.rs:618
+msgid "Paste"
+msgstr "Coller"
+
+#: src/panel.rs:619
+msgid "Paste as Plain Text"
+msgstr "Coller en texte brut"
+
+#: src/panel.rs:621
+msgid "Unpin"
+msgstr "Désépingler"
+
+#: src/panel.rs:621
+msgid "Pin"
+msgstr "Épingler"
+
+#: src/panel.rs:623
+msgid "Mark as Not Sensitive"
+msgstr "Marquer comme non sensible"
+
+#: src/panel.rs:623
+msgid "Mark as Sensitive"
+msgstr "Marquer comme sensible"
+
+#: src/panel.rs:626
+msgid "Save as Snippet"
+msgstr "Enregistrer comme extrait"
+
+#: src/panel.rs:629 src/prefs.rs:922
+msgid "Delete"
+msgstr "Supprimer"
+
+#: src/prefs.rs:15
+msgid "1 Day"
+msgstr "1 jour"
+
+#: src/prefs.rs:16
+msgid "1 Week"
+msgstr "1 semaine"
+
+#: src/prefs.rs:17
+msgid "1 Month"
+msgstr "1 mois"
+
+#: src/prefs.rs:18
+msgid "3 Months"
+msgstr "3 mois"
+
+#: src/prefs.rs:19
+msgid "1 Year"
+msgstr "1 an"
+
+#: src/prefs.rs:20
+msgid "Forever"
+msgstr "Toujours"
+
+#: src/prefs.rs:25 src/prefs.rs:741
+msgid "Off"
+msgstr "Désactivée"
+
+#: src/prefs.rs:25 src/prefs.rs:621
+msgid "Folder"
+msgstr "Dossier"
+
+#: src/prefs.rs:64
+msgid "Passcode"
+msgstr "Code d’accès"
+
+#: src/prefs.rs:65
+msgid "Detected passwords, keys and card numbers are encrypted. Viewing or pasting them needs your passcode."
+msgstr "Les mots de passe, clés et numéros de carte détectés sont chiffrés. Il faut votre code d’accès pour les voir ou les coller."
+
+#: src/prefs.rs:70
+msgid "Status"
+msgstr "État"
+
+#: src/prefs.rs:71
+msgid "Sync Now"
+msgstr "Synchroniser maintenant"
+
+#: src/prefs.rs:74
+msgid "Reusable text. Placeholders: {{date}}, {{time}}, {{clipboard}}, {{cursor}}."
+msgstr "Textes réutilisables. Variables : {{date}}, {{time}}, {{clipboard}}, {{cursor}}."
+
+#: src/prefs.rs:150
+msgid "General"
+msgstr "Général"
+
+#: src/prefs.rs:155
+msgid "Save Clipboard History"
+msgstr "Enregistrer l’historique du presse-papiers"
+
+#: src/prefs.rs:156
+msgid "Copied items are saved automatically"
+msgstr "Les éléments copiés sont enregistrés automatiquement"
+
+#: src/prefs.rs:162
+msgid "Shortcut"
+msgstr "Raccourci"
+
+#: src/prefs.rs:166
+msgid "Pasting"
+msgstr "Collage"
+
+#: src/prefs.rs:169
+msgid "Paste Directly"
+msgstr "Coller directement"
+
+#: src/prefs.rs:170
+msgid "Insert the chosen item into the previous app. Otherwise it is only copied"
+msgstr "Insérer l’élément choisi dans l’application précédente. Sinon, il est seulement copié"
+
+#: src/prefs.rs:176
+msgid "Insert the chosen item into the previous app (X11 only — on Wayland press Ctrl+V)"
+msgstr "Insérer l’élément choisi dans l’application précédente (X11 uniquement — sous Wayland, appuyez sur Ctrl+V)"
+
+#: src/prefs.rs:181
+msgctxt "setting"
+msgid "Paste as Plain Text"
+msgstr "Coller en texte brut"
+
+#: src/prefs.rs:182
+msgid "Strip formatting by default. Shift+Enter does the opposite"
+msgstr "Sans mise en forme par défaut. Maj+Entrée fait l’inverse"
+
+#: src/prefs.rs:188
+msgid "Startup"
+msgstr "Démarrage"
+
+#: src/prefs.rs:190
+msgid "Launch at Login"
+msgstr "Lancer à l’ouverture de session"
+
+#: src/prefs.rs:191
+msgid "Keep history even before you open Copiera"
+msgstr "Conserver l’historique même avant d’ouvrir Copiera"
+
+#: src/prefs.rs:204
+msgid "The system did not allow running in the background"
+msgstr "Le système n’a pas autorisé l’exécution en arrière-plan"
+
+#: src/prefs.rs:217
+msgid "Show Clipboard History"
+msgstr "Afficher l’historique du presse-papiers"
+
+#: src/prefs.rs:221
+msgid "Managed by your desktop"
+msgstr "Géré par votre environnement de bureau"
+
+#: src/prefs.rs:222
+msgid "Not set"
+msgstr "Non défini"
+
+#: src/prefs.rs:225
+msgid "Change…"
+msgstr "Modifier…"
+
+#: src/prefs.rs:240
+msgid "Add a custom shortcut in system settings with the command “copiera --toggle”"
+msgstr "Ajoutez un raccourci personnalisé dans les paramètres du système avec la commande « copiera --toggle »"
+
+#: src/prefs.rs:243
+msgid "Copy Command"
+msgstr "Copier la commande"
+
+#: src/prefs.rs:250
+msgid "Command copied"
+msgstr "Commande copiée"
+
+#: src/prefs.rs:265
+msgid "Keep History"
+msgstr "Conservation de l’historique"
+
+#: src/prefs.rs:266
+msgid "Pinned items are kept forever"
+msgstr "Les éléments épinglés sont conservés pour toujours"
+
+#: src/prefs.rs:271
+msgid "Delete Items Older Than"
+msgstr "Durée de conservation"
+
+#: src/prefs.rs:283
+msgid "Maximum Items"
+msgstr "Nombre maximal d’éléments"
+
+#: src/prefs.rs:284
+msgid "Oldest unpinned items are removed first"
+msgstr "Les éléments non épinglés les plus anciens sont supprimés en premier"
+
+#: src/prefs.rs:291
+msgid "Largest Image"
+msgstr "Taille maximale des images"
+
+#: src/prefs.rs:292
+msgid "Megabytes"
+msgstr "En mégaoctets"
+
+#: src/prefs.rs:301
+msgid "Clear History"
+msgstr "Effacer l’historique"
+
+#: src/prefs.rs:302
+msgid "Delete every item except pinned ones"
+msgstr "Supprimer tous les éléments sauf les épinglés"
+
+#: src/prefs.rs:305
+msgid "Clear…"
+msgstr "Effacer…"
+
+#: src/prefs.rs:313
+msgid "Unpinned items will be deleted on every synced device."
+msgstr "Les éléments non épinglés seront supprimés sur chaque appareil synchronisé."
+
+#: src/prefs.rs:319
+msgid "Deleted {n} item"
+msgid_plural "Deleted {n} items"
+msgstr[0] "{n} élément supprimé"
+msgstr[1] "{n} éléments supprimés"
+
+#: src/prefs.rs:334
+msgid "Privacy"
+msgstr "Confidentialité"
+
+#: src/prefs.rs:336
+msgid "Sensitive Content"
+msgstr "Contenus sensibles"
+
+#: src/prefs.rs:339
+msgid "Skip Passwords From Password Managers"
+msgstr "Ignorer les mots de passe des gestionnaires de mots de passe"
+
+#: src/prefs.rs:340
+msgid "Items marked as concealed are never saved"
+msgstr "Les éléments marqués comme masqués ne sont jamais enregistrés"
+
+#: src/prefs.rs:346
+msgid "Skip Transient Items"
+msgstr "Ignorer les éléments temporaires"
+
+#: src/prefs.rs:347
+msgid "Items apps mark as temporary"
+msgstr "Les éléments que les applications marquent comme temporaires"
+
+#: src/prefs.rs:353
+msgid "Detect Sensitive Content"
+msgstr "Détecter les contenus sensibles"
+
+#: src/prefs.rs:354
+msgid "Recognize passwords, keys, tokens, card and bank numbers and hide them"
+msgstr "Reconnaître et masquer les mots de passe, clés, jetons, numéros de carte et de compte bancaire"
+
+#: src/prefs.rs:360
+msgid "Forget Unprotected Secrets After"
+msgstr "Oublier les secrets non protégés après"
+
+#: src/prefs.rs:361
+msgid "Minutes. Applies while no passcode is set"
+msgstr "En minutes. S’applique tant qu’aucun code d’accès n’est configuré"
+
+#: src/prefs.rs:387 src/prefs.rs:472
+msgid "Set Up Passcode"
+msgstr "Configurer un code d’accès"
+
+#: src/prefs.rs:388
+msgid "Required to keep sensitive items longer than an hour"
+msgstr "Nécessaire pour conserver les éléments sensibles plus d’une heure"
+
+#: src/prefs.rs:399
+msgid "Locked"
+msgstr "Verrouillé"
+
+#: src/prefs.rs:399
+msgid "Unlocked"
+msgstr "Déverrouillé"
+
+#: src/prefs.rs:401
+msgid "Sensitive items stay hidden until you enter your passcode"
+msgstr "Les éléments sensibles restent masqués jusqu’à ce que vous saisissiez votre code d’accès"
+
+#: src/prefs.rs:403
+msgid "Sensitive items can be viewed and pasted"
+msgstr "Les éléments sensibles peuvent être affichés et collés"
+
+#: src/prefs.rs:412
+msgid "Lock Now"
+msgstr "Verrouiller maintenant"
+
+#: src/prefs.rs:421
+msgid "Lock Automatically After"
+msgstr "Verrouiller automatiquement après"
+
+#: src/prefs.rs:422
+msgid "Minutes of inactivity"
+msgstr "Minutes d’inactivité"
+
+#: src/prefs.rs:429 src/prefs.rs:472
+msgid "Change Passcode"
+msgstr "Modifier le code d’accès"
+
+#: src/prefs.rs:436
+msgid "Forgot Passcode"
+msgstr "Code d’accès oublié"
+
+#: src/prefs.rs:437
+msgid "Deletes all protected items. They cannot be recovered"
+msgstr "Supprime tous les éléments protégés. Ils ne pourront pas être récupérés"
+
+#: src/prefs.rs:455
+msgid "Current passcode"
+msgstr "Code d’accès actuel"
+
+#: src/prefs.rs:458
+msgid "New passcode (6+ characters)"
+msgstr "Nouveau code d’accès (6 caractères minimum)"
+
+#: src/prefs.rs:462
+msgid "Repeat new passcode"
+msgstr "Répétez le nouveau code d’accès"
+
+#: src/prefs.rs:473
+msgid "There is no way to recover a forgotten passcode. Protected items would have to be deleted."
+msgstr "Un code d’accès oublié ne peut pas être récupéré. Les éléments protégés devraient alors être supprimés."
+
+#: src/prefs.rs:478 src/prefs.rs:914
+msgid "Save"
+msgstr "Enregistrer"
+
+#: src/prefs.rs:505
+msgid "Passcode saved"
+msgstr "Code d’accès enregistré"
+
+#: src/prefs.rs:507
+msgid "Something went wrong"
+msgstr "Un problème est survenu"
+
+#: src/prefs.rs:517
+msgid "Delete Protected Items?"
+msgstr "Supprimer les éléments protégés ?"
+
+#: src/prefs.rs:518
+msgid "Your passcode will be removed and every protected item deleted on all synced devices. This cannot be undone."
+msgstr "Votre code d’accès sera supprimé, ainsi que tous les éléments protégés sur tous les appareils synchronisés. Cette action est irréversible."
+
+#: src/prefs.rs:522
+msgid "Delete and Reset"
+msgstr "Supprimer et réinitialiser"
+
+#: src/prefs.rs:527
+msgid "Deleted {n} protected item"
+msgid_plural "Deleted {n} protected items"
+msgstr[0] "{n} élément protégé supprimé"
+msgstr[1] "{n} éléments protégés supprimés"
+
+#: src/prefs.rs:537
+msgid "Ignored Apps"
+msgstr "Applications ignorées"
+
+#: src/prefs.rs:538
+msgid "Nothing copied in these apps is saved. Use the process or window class name"
+msgstr "Rien de ce qui est copié dans ces applications n’est enregistré. Utilisez le nom du processus ou la classe de la fenêtre"
+
+#: src/prefs.rs:552
+msgid "Remove"
+msgstr "Retirer"
+
+#: src/prefs.rs:566
+msgid "Add App"
+msgstr "Ajouter une application"
+
+#: src/prefs.rs:587
+msgid "Sync"
+msgstr "Synchronisation"
+
+#: src/prefs.rs:590
+msgid "Sync Between Devices"
+msgstr "Synchroniser entre appareils"
+
+#: src/prefs.rs:591
+msgid "Everything is end-to-end encrypted with your sync passphrase before it leaves this device"
+msgstr "Tout est chiffré de bout en bout avec votre phrase secrète de synchronisation avant de quitter cet appareil"
+
+#: src/prefs.rs:596
+msgid "Sync With"
+msgstr "Synchroniser via"
+
+#: src/prefs.rs:601
+msgid "WebDAV Server"
+msgstr "Serveur WebDAV"
+
+#: src/prefs.rs:602
+msgid "Nextcloud, ownCloud, Synology, Fastmail, Koofr, Yandex Disk and others"
+msgstr "Nextcloud, ownCloud, Synology, Fastmail, Koofr, Yandex Disk et d’autres"
+
+#: src/prefs.rs:605
+msgid "Server Address"
+msgstr "Adresse du serveur"
+
+#: src/prefs.rs:611
+msgid "Username"
+msgstr "Nom d’utilisateur"
+
+#: src/prefs.rs:615
+msgid "App Password"
+msgstr "Mot de passe d’application"
+
+#: src/prefs.rs:622
+msgid "A folder kept in sync by another app, such as Syncthing or the Nextcloud client"
+msgstr "Un dossier synchronisé par une autre application, comme Syncthing ou le client Nextcloud"
+
+#: src/prefs.rs:625
+msgid "Location"
+msgstr "Emplacement"
+
+#: src/prefs.rs:626
+msgid "Not chosen"
+msgstr "Non choisi"
+
+#: src/prefs.rs:632
+msgid "Options"
+msgstr "Options"
+
+#: src/prefs.rs:633
+msgid "Sync Images"
+msgstr "Synchroniser les images"
+
+#: src/prefs.rs:636
+msgid "Sync Sensitive Items"
+msgstr "Synchroniser les éléments sensibles"
+
+#: src/prefs.rs:637
+msgid "They stay encrypted with your passcode"
+msgstr "Ils restent chiffrés avec votre code d’accès"
+
+#: src/prefs.rs:643
+msgid "Sync Every"
+msgstr "Fréquence de synchronisation"
+
+#: src/prefs.rs:644
+msgid "Minutes"
+msgstr "En minutes"
+
+#: src/prefs.rs:654
+msgid "Disconnect This Device"
+msgstr "Déconnecter cet appareil"
+
+#: src/prefs.rs:655
+msgid "Stops syncing and forgets the passphrase. Synced data stays on the server"
+msgstr "Arrête la synchronisation et oublie la phrase secrète. Les données synchronisées restent sur le serveur"
+
+#: src/prefs.rs:696
+msgid "Password saved to your keyring"
+msgstr "Mot de passe enregistré dans votre trousseau"
+
+#: src/prefs.rs:703
+msgid "Choose Sync Folder"
+msgstr "Choisir le dossier de synchronisation"
+
+#: src/prefs.rs:720
+msgid "Disconnect This Device?"
+msgstr "Déconnecter cet appareil ?"
+
+#: src/prefs.rs:721
+msgid "You will need the sync passphrase to connect again."
+msgstr "Il vous faudra la phrase secrète de synchronisation pour vous reconnecter."
+
+#: src/prefs.rs:723
+msgid "Disconnect"
+msgstr "Déconnecter"
+
+#: src/prefs.rs:742
+msgid "Syncing…"
+msgstr "Synchronisation…"
+
+#: src/prefs.rs:743
+msgid "Passphrase needed"
+msgstr "Phrase secrète requise"
+
+#: src/prefs.rs:745
+msgid "Failed: {error}"
+msgstr "Échec : {error}"
+
+#: src/prefs.rs:748
+msgid "Up to date · synced {time}"
+msgstr "À jour · dernière synchronisation : {time}"
+
+#: src/prefs.rs:749
+msgid "Ready"
+msgstr "Prêt"
+
+#: src/prefs.rs:785
+msgid "Sync passphrase"
+msgstr "Phrase secrète de synchronisation"
+
+#: src/prefs.rs:788
+msgid "Create a Sync Passphrase"
+msgstr "Créer une phrase secrète de synchronisation"
+
+#: src/prefs.rs:788
+msgid "Enter Your Sync Passphrase"
+msgstr "Saisissez votre phrase secrète de synchronisation"
+
+#: src/prefs.rs:790
+msgid "It encrypts your history before upload. You will enter it once on each device. Use at least 8 characters and keep it safe: it cannot be recovered."
+msgstr "Elle chiffre votre historique avant l’envoi. Vous la saisirez une fois sur chaque appareil. Utilisez au moins 8 caractères et conservez-la en lieu sûr : elle ne peut pas être récupérée."
+
+#: src/prefs.rs:792
+msgid "This server already has Copiera data. Enter the passphrase you chose on your other device."
+msgstr "Ce serveur contient déjà des données Copiera. Saisissez la phrase secrète choisie sur votre autre appareil."
+
+#: src/prefs.rs:798
+msgid "Create"
+msgstr "Créer"
+
+#: src/prefs.rs:798
+msgid "Connect"
+msgstr "Connecter"
+
+#: src/prefs.rs:825 src/prefs.rs:918
+msgid "New Snippet"
+msgstr "Nouvel extrait"
+
+#: src/prefs.rs:845
+msgid "No snippets yet"
+msgstr "Aucun extrait pour l’instant"
+
+#: src/prefs.rs:846
+msgid "Create one here, or right-click a history item → Save as Snippet"
+msgstr "Créez-en un ici, ou faites un clic droit sur un élément de l’historique → Enregistrer comme extrait"
+
+#: src/prefs.rs:875
+msgid "Title"
+msgstr "Titre"
+
+#: src/prefs.rs:879
+msgid "Keyword (optional)"
+msgstr "Mot-clé (facultatif)"
+
+#: src/prefs.rs:883
+msgid "Folder (optional)"
+msgstr "Dossier (facultatif)"
+
+#: src/prefs.rs:918
+msgid "Edit Snippet"
+msgstr "Modifier l’extrait"
+
+#: src/prefs.rs:983
+msgid "Press the New Shortcut"
+msgstr "Appuyez sur le nouveau raccourci"
+
+#: src/prefs.rs:984
+msgid "Use at least one of Ctrl, Alt or Super. Press Esc to cancel."
+msgstr "Utilisez au moins Ctrl, Alt ou Super. Appuyez sur Échap pour annuler."
+
+#: src/prefs.rs:1033
+msgid "Save clipboard history from the moment you log in"
+msgstr "Enregistrer l’historique du presse-papiers dès l’ouverture de session"
+
+#: src/x11.rs:368
+msgid "This key is not on the keyboard"
+msgstr "Cette touche n’existe pas sur le clavier"
+
+#: src/x11.rs:389
+msgid "Another application already uses this shortcut"
+msgstr "Une autre application utilise déjà ce raccourci"

@@ -1,0 +1,17 @@
+# Binding generator configuration (read by uniffi-bindgen and uniffi-bindgen-cs).
+
+[bindings.swift]
+module_name = "CopieraCore"
+ffi_module_name = "CopieraCoreFFI"
+ffi_module_filename = "CopieraCoreFFI"
+generate_immutable_records = false
+
+[bindings.kotlin]
+package_name = "io.github.vovnit.copiera.core"
+cdylib_name = "copiera_api"
+generate_immutable_records = true
+
+[bindings.csharp]
+namespace = "Copiera.Core"
+cdylib_name = "copiera_api"
+access_modifier = "public"

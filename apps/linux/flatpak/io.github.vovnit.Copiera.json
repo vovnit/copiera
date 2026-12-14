@@ -1,0 +1,39 @@
+{
+  "id": "io.github.vovnit.Copiera",
+  "runtime": "org.gnome.Platform",
+  "runtime-version": "49",
+  "sdk": "org.gnome.Sdk",
+  "sdk-extensions": ["org.freedesktop.Sdk.Extension.rust-stable"],
+  "command": "copiera",
+  "finish-args": [
+    "--socket=wayland",
+    "--socket=x11",
+    "--share=ipc",
+    "--device=dri",
+    "--share=network"
+  ],
+  "build-options": {
+    "append-path": "/usr/lib/sdk/rust-stable/bin",
+    "env": {
+      "CARGO_HOME": "/run/build/copiera/cargo",
+      "CARGO_NET_OFFLINE": "true"
+    }
+  },
+  "modules": [
+    {
+      "name": "copiera",
+      "buildsystem": "simple",
+      "build-commands": [
+        "cargo --offline build --release -p copiera-linux",
+        "install -Dm755 target/release/copiera -t /app/bin",
+        "install -Dm644 apps/linux/data/io.github.vovnit.Copiera.desktop -t /app/share/applications",
+        "install -Dm644 apps/linux/data/io.github.vovnit.Copiera.metainfo.xml -t /app/share/metainfo",
+        "cp -r apps/linux/data/icons /app/share/"
+      ],
+      "sources": [
+        { "type": "dir", "path": "../../.." },
+        "cargo-sources.json"
+      ]
+    }
+  ]
+}

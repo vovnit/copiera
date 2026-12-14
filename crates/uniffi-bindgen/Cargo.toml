@@ -1,0 +1,10 @@
+[package]
+name = "uniffi-bindgen"
+description = "Workspace-pinned UniFFI binding generator (Swift, Kotlin). `cargo run -p uniffi-bindgen -- --help`"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+uniffi = { workspace = true, features = ["cli"] }

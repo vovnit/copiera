@@ -1,0 +1,16 @@
+<Project>
+  <!-- Shared by every project in apps/windows. -->
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <Product>Copiera</Product>
+    <Company>Copiera contributors</Company>
+    <Version>0.1.0</Version>
+    <!-- Windows projects can be built (not run) on Linux and macOS too, e.g. for CI checks. -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+</Project>

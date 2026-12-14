@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Copiera</string>
+
+    <!-- Capture from other apps -->
+    <string name="save_to_copiera">Save to Copiera</string>
+    <string name="tile_label">Save clipboard</string>
+    <string name="saved_to_copiera">Saved to Copiera</string>
+    <string name="nothing_to_save">Nothing to save</string>
+
+    <!-- Navigation -->
+    <string name="tab_history">History</string>
+    <string name="tab_snippets">Snippets</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- History -->
+    <string name="search_history">Search history</string>
+    <string name="clear_search">Clear search</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pinned">Pinned</string>
+    <string name="filter_text">Text</string>
+    <string name="filter_links">Links</string>
+    <string name="filter_code">Code</string>
+    <string name="filter_images">Images</string>
+    <string name="filter_files">Files</string>
+    <string name="filter_colors">Colors</string>
+    <string name="filter_sensitive">Sensitive</string>
+    <string name="tip_title">Saving what you copy</string>
+    <string name="tip_body">Android lets only the app you’re using read the clipboard, so Copiera saves it each time you open it. From other apps, use Share or the text selection menu (Save to Copiera), or add the Save clipboard tile to Quick Settings.</string>
+    <string name="got_it">Got it</string>
+    <string name="add_tile">Add Quick Settings tile</string>
+    <string name="add_tile_summary">Save the clipboard from anywhere in two taps</string>
+    <string name="empty_history_title">Nothing copied yet</string>
+    <string name="empty_history_body">Copy something, then come back. Images, links and text shared to Copiera appear here too.</string>
+    <string name="no_results">No matching items</string>
+    <string name="copied">Copied</string>
+    <string name="pinned">Pinned</string>
+    <string name="locked_hint">Unlock to copy</string>
+    <string name="more_actions">More actions</string>
+    <string name="close">Close</string>
+
+    <!-- Card actions -->
+    <string name="action_copy">Copy</string>
+    <string name="action_copy_plain">Copy as plain text</string>
+    <string name="action_view">View</string>
+    <string name="action_reveal">Reveal</string>
+    <string name="action_share">Share</string>
+    <string name="action_pin">Pin</string>
+    <string name="action_unpin">Unpin</string>
+    <string name="action_save_snippet">Save as snippet</string>
+    <string name="action_mark_sensitive">Mark as sensitive</string>
+    <string name="action_not_sensitive">Not sensitive</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+
+    <!-- Categories -->
+    <string name="category_text">Text</string>
+    <string name="category_link">Link</string>
+    <string name="category_code">Code</string>
+    <string name="category_color">Color</string>
+    <string name="category_email">Email</string>
+    <string name="category_phone">Phone</string>
+    <string name="category_image">Image</string>
+    <string name="category_file">File</string>
+
+    <!-- Sensitive kinds -->
+    <string name="sensitive_concealed">Hidden by app</string>
+    <string name="sensitive_password">Password</string>
+    <string name="sensitive_card">Payment card</string>
+    <string name="sensitive_iban">Bank account</string>
+    <string name="sensitive_private_key">Private key</string>
+    <string name="sensitive_token">API token</string>
+    <string name="sensitive_jwt">Access token</string>
+    <string name="sensitive_credentials">Credentials</string>
+    <string name="sensitive_user">Sensitive</string>
+
+    <!-- Snippets -->
+    <string name="new_snippet">New snippet</string>
+    <string name="edit_snippet">Edit snippet</string>
+    <string name="snippet_title">Title</string>
+    <string name="snippet_body">Text</string>
+    <string name="snippet_keyword">Keyword (optional)</string>
+    <string name="snippet_placeholders">Text can include {{date}}, {{time}} and {{clipboard}}</string>
+    <string name="snippet_saved">Saved as a snippet</string>
+    <string name="empty_snippets_title">No snippets</string>
+    <string name="empty_snippets_body">Keep text you paste often here: addresses, replies, templates. Tap one to copy it.</string>
+
+    <!-- Settings -->
+    <string name="section_capture">Capture</string>
+    <string name="section_history">History</string>
+    <string name="section_privacy">Privacy</string>
+    <string name="section_sync">Sync</string>
+    <string name="section_about">About</string>
+    <string name="capture_on_open">Save clipboard when opened</string>
+    <string name="capture_on_open_summary">Keeps whatever you copied each time Copiera comes to the front</string>
+    <string name="ignore_concealed">Skip hidden content</string>
+    <string name="ignore_concealed_summary">Don’t save what password managers and banking apps mark as sensitive</string>
+    <string name="keep_history">Keep history</string>
+    <string name="max_items">Maximum items</string>
+    <string name="clear_history">Clear history</string>
+    <string name="clear_history_summary">Pinned items are kept</string>
+    <string name="clear_history_confirm">Clear history?</string>
+    <string name="clear_history_body">All items except pinned ones will be deleted from this device and from synced devices.</string>
+    <string name="clear">Clear</string>
+    <string name="retention_day">1 day</string>
+    <string name="retention_week">1 week</string>
+    <string name="retention_month">1 month</string>
+    <string name="retention_three_months">3 months</string>
+    <string name="retention_year">1 year</string>
+    <string name="retention_forever">Forever</string>
+    <string name="unlimited">Unlimited</string>
+    <string name="detect_sensitive">Detect sensitive content</string>
+    <string name="detect_sensitive_summary">Hide passwords, card numbers, keys and tokens behind a mask</string>
+    <string name="set_up_passcode">Set up passcode</string>
+    <string name="set_up_passcode_summary">Encrypts sensitive items; you’ll need it to see them</string>
+    <string name="passcode_setup_body">Sensitive items are encrypted with this passcode. Use at least 6 characters. If you forget it, protected items can’t be recovered.</string>
+    <string name="unprotected_ttl">Delete unprotected sensitive items after</string>
+    <string name="change_passcode">Change passcode</string>
+    <string name="lock_now">Lock now</string>
+    <string name="biometric_unlock">Unlock with biometrics</string>
+    <string name="biometric_unlock_summary">Use your fingerprint or face instead of the passcode</string>
+    <string name="biometric_enable_title">Turn on biometric unlock</string>
+    <string name="auto_lock">Lock automatically after</string>
+    <string name="auto_lock_never">Only when locked manually</string>
+    <string name="reset_passcode">Forget passcode</string>
+    <string name="reset_passcode_summary">Deletes protected items and removes the passcode</string>
+    <string name="reset_passcode_confirm">Forget passcode?</string>
+    <string name="reset_passcode_body">Protected items will be deleted for good. Other items stay.</string>
+    <string name="reset">Forget</string>
+    <string name="current_passcode">Current passcode</string>
+    <string name="new_passcode">New passcode</string>
+    <string name="repeat_passcode">Repeat passcode</string>
+    <string name="passcodes_differ">The two entries don’t match</string>
+    <string name="passcode_offer_title">Protect sensitive items</string>
+    <string name="not_now">Not now</string>
+
+    <!-- Sync -->
+    <string name="sync_summary">History and snippets are encrypted on this device before upload. Use the same sync passphrase on every device.</string>
+    <string name="sync_off">Off</string>
+    <string name="sync_webdav">WebDAV</string>
+    <string name="webdav_url">Server folder URL</string>
+    <string name="webdav_username">Username</string>
+    <string name="webdav_password">Password</string>
+    <string name="webdav_password_summary">Stored in the Android Keystore. For Nextcloud, use an app password.</string>
+    <string name="sync_now">Sync now</string>
+    <string name="sync_images">Sync images</string>
+    <string name="sync_sensitive">Sync sensitive items</string>
+    <string name="sync_sensitive_summary">They stay encrypted end to end</string>
+    <string name="sync_syncing">Syncing…</string>
+    <string name="sync_needs_passphrase">Enter the sync passphrase to continue</string>
+    <string name="sync_failed">Sync failed</string>
+    <string name="sync_last">Last synced %1$s</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="disconnect_confirm">Stop syncing?</string>
+    <string name="disconnect_body">Items stay on this device and on the server. The sync passphrase is removed from this device.</string>
+    <string name="passphrase">Sync passphrase</string>
+    <string name="passphrase_repeat">Repeat passphrase</string>
+    <string name="passphrase_create">Create a sync passphrase</string>
+    <string name="passphrase_create_body">It encrypts everything Copiera uploads. You’ll enter it on your other devices. Use at least 8 characters; it can’t be recovered.</string>
+    <string name="passphrase_enter">Enter sync passphrase</string>
+    <string name="passphrase_enter_body">This server already has Copiera data. Enter the passphrase you chose on your other device.</string>
+    <string name="continue_action">Continue</string>
+    <string name="version">Version %1$s (core %2$s)</string>
+
+    <!-- Unlock -->
+    <string name="unlock_title">Unlock sensitive items</string>
+    <string name="unlock_body">Enter your Copiera passcode.</string>
+    <string name="passcode">Passcode</string>
+    <string name="unlock">Unlock</string>
+    <string name="use_passcode">Use passcode</string>
+    <string name="use_biometrics">Biometrics</string>
+
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Errors -->
+    <string name="error_locked">Unlock to use sensitive items</string>
+    <string name="error_no_passcode">Set up a passcode first</string>
+    <string name="error_wrong_passcode">Wrong passcode</string>
+    <string name="error_rate_limited">Too many attempts. Try again in %1$d s.</string>
+    <string name="error_weak_passcode">Use at least 6 characters</string>
+    <string name="error_wrong_sync_passphrase">Wrong sync passphrase</string>
+    <string name="error_sync_passphrase_required">Enter the sync passphrase</string>
+    <string name="error_sync_off">Sync is off</string>
+    <string name="error_network">Couldn’t reach the server: %1$s</string>
+    <string name="error_not_found">That item no longer exists</string>
+    <string name="error_biometric_reset">Biometric unlock was turned off because your biometrics changed. Use your passcode.</string>
+    <string name="error_input_shortcut">Use a modifier key with the shortcut</string>
+    <string name="error_input_not_text">Only text items can do this</string>
+    <string name="error_input_vault_set_up">A passcode is already set up</string>
+    <string name="error_input_empty_snippet">Enter the snippet text</string>
+    <string name="error_input_keyword_spaces">Keywords can’t contain spaces</string>
+    <string name="error_input_keyword_taken">The keyword “%1$s” is already used by “%2$s”</string>
+    <string name="error_input_webdav_url">Enter a server address that starts with https://</string>
+    <string name="error_input_unsafe_path">The synced data is damaged</string>
+    <string name="error_input_secret_store">Couldn’t save the secret in the Android Keystore</string>
+
+    <plurals name="passcode_offer_body">
+        <item quantity="one">Copiera hid a password or key. Set a passcode to keep such items encrypted; without one they’re deleted after %1$d minute.</item>
+        <item quantity="other">Copiera hid a password or key. Set a passcode to keep such items encrypted; without one they’re deleted after %1$d minutes.</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%1$d minute</item>
+        <item quantity="other">%1$d minutes</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">%1$d hour</item>
+        <item quantity="other">%1$d hours</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <plurals name="more_files">
+        <item quantity="one">+%1$d more</item>
+        <item quantity="other">+%1$d more</item>
+    </plurals>
+</resources>

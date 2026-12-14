@@ -1,0 +1,33 @@
+[package]
+name = "copiera-linux"
+description = "Copiera for Linux — GTK 4 / libadwaita shell"
+version.workspace = true
+edition.workspace = true
+rust-version = "1.89"
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "copiera"
+path = "src/main.rs"
+
+[features]
+default = []
+# Bottom-anchored overlay panel on wlroots/KDE/COSMIC (needs libgtk4-layer-shell).
+layer-shell = ["dep:gtk4-layer-shell"]
+
+[dependencies]
+copiera-api.workspace = true
+log.workspace = true
+gtk = { package = "gtk4", version = "0.11", features = ["v4_14"] }
+gdk-x11 = { package = "gdk4-x11", version = "0.11" }
+adw = { package = "libadwaita", version = "0.9", features = ["v1_5"] }
+glib = { version = "0.22", features = ["log"] }
+libsecret = "0.9"
+x11rb = { version = "0.14", features = ["xfixes", "xtest"] }
+ashpd = { version = "0.14", default-features = false, features = ["async-io", "background", "global_shortcuts"] }
+futures-util = "0.3"
+async-channel = "2"
+base64.workspace = true
+gtk4-layer-shell = { version = "0.9", optional = true }
