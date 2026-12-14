@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve"><value>Поиск в истории</value></data>
+  <data name="SearchBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Поиск в истории</value></data>
+  <data name="SettingsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Параметры (Ctrl+,)</value></data>
+  <data name="SettingsButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Параметры</value></data>
+  <data name="CardList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>История буфера обмена</value></data>
+  <data name="SnippetList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Шаблоны</value></data>
+  <data name="SettingsWindowTitle.Text" xml:space="preserve"><value>Параметры Copiera</value></data>
+  <data name="Nav_General.Content" xml:space="preserve"><value>Общие</value></data>
+  <data name="Nav_History.Content" xml:space="preserve"><value>История</value></data>
+  <data name="Nav_Privacy.Content" xml:space="preserve"><value>Конфиденциальность и защита</value></data>
+  <data name="Nav_Sync.Content" xml:space="preserve"><value>Синхронизация</value></data>
+  <data name="Nav_Snippets.Content" xml:space="preserve"><value>Шаблоны</value></data>
+  <data name="Nav_About.Content" xml:space="preserve"><value>О программе</value></data>
+  <data name="ShortcutError.Title" xml:space="preserve"><value>Сочетание клавиш недоступно</value></data>
+  <data name="ShortcutError.Message" xml:space="preserve"><value>Это сочетание клавиш уже использует другое приложение. Выберите другое.</value></data>
+  <data name="Settings_Shortcut.Header" xml:space="preserve"><value>Открыть историю буфера обмена</value></data>
+  <data name="Settings_Shortcut.Description" xml:space="preserve"><value>Сочетание клавиш, которое открывает панель из любого приложения</value></data>
+  <data name="Settings_PasteDirectly.Header" xml:space="preserve"><value>Вставлять выбранный элемент</value></data>
+  <data name="Settings_PasteDirectly.Description" xml:space="preserve"><value>Вставлять в приложение, в котором вы работали. Если выключено, элемент только копируется.</value></data>
+  <data name="Settings_PastePlainText.Header" xml:space="preserve"><value>Вставлять как обычный текст</value></data>
+  <data name="Settings_PastePlainText.Description" xml:space="preserve"><value>Без форматирования. Удерживайте Shift при выборе элемента, чтобы сделать наоборот.</value></data>
+  <data name="Settings_LaunchAtLogin.Header" xml:space="preserve"><value>Запускать вместе с Windows</value></data>
+  <data name="Settings_LaunchAtLogin.Description" xml:space="preserve"><value>Продолжать сохранять буфер обмена после входа в систему</value></data>
+  <data name="Settings_Capture.Header" xml:space="preserve"><value>Сохранять историю буфера обмена</value></data>
+  <data name="Settings_Capture.Description" xml:space="preserve"><value>Выключите, чтобы приостановить сохранение. Это можно сделать и через значок в области уведомлений.</value></data>
+  <data name="Settings_Retention.Header" xml:space="preserve"><value>Срок хранения</value></data>
+  <data name="Settings_Retention.Description" xml:space="preserve"><value>Закреплённые элементы и шаблоны хранятся всегда</value></data>
+  <data name="Settings_MaxItems.Header" xml:space="preserve"><value>Максимальное число элементов</value></data>
+  <data name="Settings_MaxItems.Description" xml:space="preserve"><value>Сначала удаляются самые старые незакреплённые элементы</value></data>
+  <data name="Settings_MaxImage.Header" xml:space="preserve"><value>Максимальный размер изображения (МБ)</value></data>
+  <data name="Settings_MaxImage.Description" xml:space="preserve"><value>Изображения большего размера не сохраняются</value></data>
+  <data name="Settings_IgnoreConcealed.Header" xml:space="preserve"><value>Пропускать элементы, скрытые приложениями</value></data>
+  <data name="Settings_IgnoreConcealed.Description" xml:space="preserve"><value>Менеджеры паролей помечают то, что копируют. Оставьте включённым, чтобы никогда это не сохранять.</value></data>
+  <data name="Settings_ExcludedApps.Header" xml:space="preserve"><value>Игнорируемые приложения</value></data>
+  <data name="Settings_ExcludedApps.Description" xml:space="preserve"><value>Скопированное в этих приложениях не сохраняется</value></data>
+  <data name="RemoveButton.Content" xml:space="preserve"><value>Удалить</value></data>
+  <data name="NewApp.PlaceholderText" xml:space="preserve"><value>Имя файла программы, например keepassxc.exe</value></data>
+  <data name="NewApp.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Игнорируемая программа</value></data>
+  <data name="AddButton.Content" xml:space="preserve"><value>Добавить</value></data>
+  <data name="Settings_ClearHistory.Header" xml:space="preserve"><value>Очистить историю</value></data>
+  <data name="Settings_ClearHistory.Description" xml:space="preserve"><value>Удалить всё, кроме закреплённых элементов и шаблонов</value></data>
+  <data name="ClearButton.Content" xml:space="preserve"><value>Очистить</value></data>
+  <data name="Settings_DetectSensitive.Header" xml:space="preserve"><value>Распознавать конфиденциальные данные</value></data>
+  <data name="Settings_DetectSensitive.Description" xml:space="preserve"><value>Пароли, номера карт, IBAN, ключи и токены скрываются в истории</value></data>
+  <data name="Settings_Passcode.Header" xml:space="preserve"><value>Код-пароль</value></data>
+  <data name="Settings_Passcode.Description" xml:space="preserve"><value>Шифрует конфиденциальные элементы. Чтобы увидеть или вставить их, нужен этот код или Windows Hello.</value></data>
+  <data name="LockButton.Content" xml:space="preserve"><value>Заблокировать</value></data>
+  <data name="ChangePasscodeButton.Content" xml:space="preserve"><value>Изменить</value></data>
+  <data name="SetUpPasscodeButton.Content" xml:space="preserve"><value>Настроить</value></data>
+  <data name="Settings_Hello.Header" xml:space="preserve"><value>Разблокировка с Windows Hello</value></data>
+  <data name="Settings_Hello.Description" xml:space="preserve"><value>Используйте лицо, отпечаток пальца или PIN-код вместо код-пароля</value></data>
+  <data name="Settings_AutoLock.Header" xml:space="preserve"><value>Время до блокировки</value></data>
+  <data name="Settings_AutoLock.Description" xml:space="preserve"><value>Сколько времени без использования конфиденциальных элементов проходит, прежде чем снова потребуется код-пароль</value></data>
+  <data name="Settings_UnprotectedTtl.Header" xml:space="preserve"><value>Срок хранения конфиденциальных элементов без код-пароля</value></data>
+  <data name="Settings_UnprotectedTtl.Description" xml:space="preserve"><value>Незашифрованные конфиденциальные элементы удаляются по истечении этого времени</value></data>
+  <data name="Settings_ResetVault.Header" xml:space="preserve"><value>Забыли код-пароль?</value></data>
+  <data name="Settings_ResetVault.Description" xml:space="preserve"><value>Сбросить его и удалить все защищённые элементы</value></data>
+  <data name="ResetButton.Content" xml:space="preserve"><value>Сбросить</value></data>
+  <data name="Sync_Intro.Text" xml:space="preserve"><value>Синхронизируйте историю и шаблоны между устройствами через собственное хранилище. Всё шифруется парольной фразой синхронизации до того, как покинет этот компьютер.</value></data>
+  <data name="Settings_SyncProvider.Header" xml:space="preserve"><value>Синхронизировать через</value></data>
+  <data name="Settings_SyncProvider.Description" xml:space="preserve"><value>Сервер WebDAV (Nextcloud, ownCloud, NAS) или папку, которую синхронизирует другое приложение</value></data>
+  <data name="Settings_WebDavUrl.Header" xml:space="preserve"><value>Адрес сервера</value></data>
+  <data name="Settings_WebDavUrl.Description" xml:space="preserve"><value>Для Nextcloud: https://cloud.example.com/remote.php/dav/files/USER/</value></data>
+  <data name="Settings_WebDavUser.Header" xml:space="preserve"><value>Имя пользователя</value></data>
+  <data name="Settings_WebDavPassword.Header" xml:space="preserve"><value>Пароль</value></data>
+  <data name="Settings_WebDavPassword.Description" xml:space="preserve"><value>Используйте пароль приложения, если сервер это поддерживает. Он хранится в зашифрованном виде.</value></data>
+  <data name="Settings_SyncFolder.Header" xml:space="preserve"><value>Папка</value></data>
+  <data name="BrowseButton.Content" xml:space="preserve"><value>Обзор…</value></data>
+  <data name="Settings_SyncImages.Header" xml:space="preserve"><value>Синхронизировать изображения</value></data>
+  <data name="Settings_SyncImages.Description" xml:space="preserve"><value>Требует больше места и трафика</value></data>
+  <data name="Settings_SyncSensitive.Header" xml:space="preserve"><value>Синхронизировать конфиденциальные элементы</value></data>
+  <data name="Settings_SyncSensitive.Description" xml:space="preserve"><value>На каждом устройстве они остаются зашифрованными вашим код-паролем</value></data>
+  <data name="Settings_SyncInterval.Header" xml:space="preserve"><value>Интервал синхронизации</value></data>
+  <data name="Settings_SyncNow.Header" xml:space="preserve"><value>Синхронизировать сейчас</value></data>
+  <data name="SyncNowButton.Content" xml:space="preserve"><value>Синхронизировать</value></data>
+  <data name="Snippets_Intro.Text" xml:space="preserve"><value>Текст, который вы часто вставляете. Шаблоны открываются на вкладке «Шаблоны» в панели. В них можно использовать {{date}}, {{time}}, {{clipboard}} и {{cursor}}.</value></data>
+  <data name="NewSnippetButton.Content" xml:space="preserve"><value>Новый шаблон</value></data>
+  <data name="DeleteSnippetButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Удалить шаблон</value></data>
+  <data name="DeleteSnippetButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Удалить</value></data>
+  <data name="Settings_Version.Header" xml:space="preserve"><value>Copiera</value></data>
+  <data name="Settings_Source.Header" xml:space="preserve"><value>Исходный код</value></data>
+  <data name="Settings_Source.Description" xml:space="preserve"><value>Сообщить о проблеме или узнать, как работает Copiera</value></data>
+  <data name="About_Privacy.Text" xml:space="preserve"><value>История буфера обмена остаётся на этом компьютере. Она никуда не отправляется, пока вы не включите синхронизацию, и даже тогда — только со сквозным шифрованием в выбранное вами хранилище.</value></data>
+  <data name="Filter_All" xml:space="preserve"><value>Все</value></data>
+  <data name="Filter_Pinned" xml:space="preserve"><value>Закреплённые</value></data>
+  <data name="Filter_Text" xml:space="preserve"><value>Текст</value></data>
+  <data name="Filter_Links" xml:space="preserve"><value>Ссылки</value></data>
+  <data name="Filter_Code" xml:space="preserve"><value>Код</value></data>
+  <data name="Filter_Images" xml:space="preserve"><value>Изображения</value></data>
+  <data name="Filter_Files" xml:space="preserve"><value>Файлы</value></data>
+  <data name="Filter_Colors" xml:space="preserve"><value>Цвета</value></data>
+  <data name="Filter_Sensitive" xml:space="preserve"><value>Конфиденциальные</value></data>
+  <data name="Filter_Snippets" xml:space="preserve"><value>Шаблоны</value></data>
+  <data name="Category_Text" xml:space="preserve"><value>Текст</value></data>
+  <data name="Category_Link" xml:space="preserve"><value>Ссылка</value></data>
+  <data name="Category_Code" xml:space="preserve"><value>Код</value></data>
+  <data name="Category_Color" xml:space="preserve"><value>Цвет</value></data>
+  <data name="Category_Email" xml:space="preserve"><value>Эл. почта</value></data>
+  <data name="Category_Phone" xml:space="preserve"><value>Номер телефона</value></data>
+  <data name="Category_Image" xml:space="preserve"><value>Изображение</value></data>
+  <data name="Category_File" xml:space="preserve"><value>Файлы</value></data>
+  <data name="Sensitive_Concealed" xml:space="preserve"><value>Скрытое</value></data>
+  <data name="Sensitive_Password" xml:space="preserve"><value>Пароль</value></data>
+  <data name="Sensitive_PaymentCard" xml:space="preserve"><value>Номер карты</value></data>
+  <data name="Sensitive_Iban" xml:space="preserve"><value>IBAN</value></data>
+  <data name="Sensitive_PrivateKey" xml:space="preserve"><value>Закрытый ключ</value></data>
+  <data name="Sensitive_ApiToken" xml:space="preserve"><value>API-токен</value></data>
+  <data name="Sensitive_Jwt" xml:space="preserve"><value>Токен доступа</value></data>
+  <data name="Sensitive_Credentials" xml:space="preserve"><value>Учётные данные</value></data>
+  <data name="Sensitive_UserMarked" xml:space="preserve"><value>Конфиденциальное</value></data>
+  <data name="Retention_Day" xml:space="preserve"><value>1 день</value></data>
+  <data name="Retention_Week" xml:space="preserve"><value>1 неделя</value></data>
+  <data name="Retention_Month" xml:space="preserve"><value>1 месяц</value></data>
+  <data name="Retention_ThreeMonths" xml:space="preserve"><value>3 месяца</value></data>
+  <data name="Retention_Year" xml:space="preserve"><value>1 год</value></data>
+  <data name="Retention_Forever" xml:space="preserve"><value>Бессрочно</value></data>
+  <data name="Time_JustNow" xml:space="preserve"><value>Только что</value></data>
+  <data name="Time_Minutes" xml:space="preserve"><value>{0} мин назад</value></data>
+  <data name="Time_Hours" xml:space="preserve"><value>{0} ч назад</value></data>
+  <data name="Time_Yesterday" xml:space="preserve"><value>Вчера</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Что-то пошло не так</value></data>
+  <data name="Error_Locked" xml:space="preserve"><value>Разблокируйте, чтобы использовать конфиденциальные элементы</value></data>
+  <data name="Error_NoPasscode" xml:space="preserve"><value>Сначала настройте код-пароль</value></data>
+  <data name="Error_RateLimited" xml:space="preserve"><value>Слишком много попыток. Повторите через {0} с.</value></data>
+  <data name="Error_WrongPasscode" xml:space="preserve"><value>Неверный код-пароль</value></data>
+  <data name="Error_WeakPasscode" xml:space="preserve"><value>Используйте не менее 6 символов</value></data>
+  <data name="Error_WrongSyncPassphrase" xml:space="preserve"><value>Неверная парольная фраза синхронизации</value></data>
+  <data name="Error_SyncPassphraseRequired" xml:space="preserve"><value>Введите парольную фразу синхронизации, чтобы продолжить</value></data>
+  <data name="Error_SyncOff" xml:space="preserve"><value>Синхронизация выключена</value></data>
+  <data name="Error_Network" xml:space="preserve"><value>Не удалось связаться с сервером: {0}</value></data>
+  <data name="Error_NotFound" xml:space="preserve"><value>Этого элемента больше нет</value></data>
+  <data name="Error_HelloReset" xml:space="preserve"><value>Данные Windows Hello изменились. Введите код-пароль, затем снова включите Windows Hello.</value></data>
+  <data name="Error_ShortcutTaken" xml:space="preserve"><value>Это сочетание клавиш уже использует другое приложение</value></data>
+  <data name="Error_PasscodesDiffer" xml:space="preserve"><value>Код-пароли не совпадают</value></data>
+  <data name="Error_PassphrasesDiffer" xml:space="preserve"><value>Парольные фразы не совпадают</value></data>
+  <data name="Error_Input_Shortcut" xml:space="preserve"><value>Используйте Ctrl, Alt или Win вместе с клавишей</value></data>
+  <data name="Error_Input_NotText" xml:space="preserve"><value>Это можно сделать только с текстом</value></data>
+  <data name="Error_Input_VaultAlreadySetUp" xml:space="preserve"><value>Код-пароль уже настроен</value></data>
+  <data name="Error_Input_EmptySnippet" xml:space="preserve"><value>Введите текст шаблона</value></data>
+  <data name="Error_Input_KeywordSpaces" xml:space="preserve"><value>Ключевое слово не может содержать пробелы</value></data>
+  <data name="Error_Input_KeywordTaken" xml:space="preserve"><value>Ключевое слово «{0}» уже используется в шаблоне «{1}»</value></data>
+  <data name="Error_Input_WebDavUrl" xml:space="preserve"><value>Введите адрес сервера, который начинается с https://</value></data>
+  <data name="Error_Input_UnsafePath" xml:space="preserve"><value>Синхронизированные данные повреждены</value></data>
+  <data name="Error_Input_SecretStore" xml:space="preserve"><value>Windows не удалось надёжно сохранить секрет</value></data>
+  <data name="Notice_SnippetSaved" xml:space="preserve"><value>Сохранено как шаблон</value></data>
+  <data name="Pinned" xml:space="preserve"><value>Закреплено</value></data>
+  <data name="Unlimited" xml:space="preserve"><value>Без ограничений</value></data>
+  <data name="Items_One" xml:space="preserve"><value>{0:N0} элемент</value></data>
+  <data name="Items_Few" xml:space="preserve"><value>{0:N0} элемента</value></data>
+  <data name="Items_Many" xml:space="preserve"><value>{0:N0} элементов</value></data>
+  <data name="Items_Other" xml:space="preserve"><value>{0:N0} элемента</value></data>
+  <data name="AutoLock_Never" xml:space="preserve"><value>Никогда</value></data>
+  <data name="Duration_Minutes_One" xml:space="preserve"><value>{0} минута</value></data>
+  <data name="Duration_Minutes_Few" xml:space="preserve"><value>{0} минуты</value></data>
+  <data name="Duration_Minutes_Many" xml:space="preserve"><value>{0} минут</value></data>
+  <data name="Duration_Minutes_Other" xml:space="preserve"><value>{0} минуты</value></data>
+  <data name="Duration_Hours_One" xml:space="preserve"><value>{0} час</value></data>
+  <data name="Duration_Hours_Few" xml:space="preserve"><value>{0} часа</value></data>
+  <data name="Duration_Hours_Many" xml:space="preserve"><value>{0} часов</value></data>
+  <data name="Duration_Hours_Other" xml:space="preserve"><value>{0} часа</value></data>
+  <data name="Duration_Days_One" xml:space="preserve"><value>{0} день</value></data>
+  <data name="Duration_Days_Few" xml:space="preserve"><value>{0} дня</value></data>
+  <data name="Duration_Days_Many" xml:space="preserve"><value>{0} дней</value></data>
+  <data name="Duration_Days_Other" xml:space="preserve"><value>{0} дня</value></data>
+  <data name="Sync_Syncing" xml:space="preserve"><value>Синхронизация…</value></data>
+  <data name="Sync_NeedsPassphrase" xml:space="preserve"><value>Введите парольную фразу синхронизации, чтобы начать</value></data>
+  <data name="Sync_Failed" xml:space="preserve"><value>Последняя синхронизация не удалась</value></data>
+  <data name="Sync_Last" xml:space="preserve"><value>Последняя синхронизация: {0}</value></data>
+  <data name="Sync_Off" xml:space="preserve"><value>Не синхронизировать</value></data>
+  <data name="Sync_WebDav" xml:space="preserve"><value>WebDAV</value></data>
+  <data name="Sync_Folder" xml:space="preserve"><value>Папка</value></data>
+  <data name="Tray_Open" xml:space="preserve"><value>Открыть историю буфера обмена	{0}</value></data>
+  <data name="Tray_Pause" xml:space="preserve"><value>Приостановить сохранение</value></data>
+  <data name="Tray_Settings" xml:space="preserve"><value>Параметры</value></data>
+  <data name="Tray_Quit" xml:space="preserve"><value>Выйти из Copiera</value></data>
+  <data name="Tray_Tooltip" xml:space="preserve"><value>Copiera — {0}, чтобы открыть</value></data>
+  <data name="Tray_TooltipPaused" xml:space="preserve"><value>Copiera — сохранение приостановлено</value></data>
+  <data name="Empty_HistoryTitle" xml:space="preserve"><value>Пока ничего не скопировано</value></data>
+  <data name="Empty_HistoryBody" xml:space="preserve"><value>Скопируйте что-нибудь в любом приложении, и оно появится здесь.</value></data>
+  <data name="Empty_SearchTitle" xml:space="preserve"><value>Ничего не найдено</value></data>
+  <data name="Empty_SearchBody" xml:space="preserve"><value>Попробуйте другие слова или другой фильтр.</value></data>
+  <data name="Empty_SnippetsTitle" xml:space="preserve"><value>Шаблонов пока нет</value></data>
+  <data name="Empty_SnippetsBody" xml:space="preserve"><value>Добавьте текст, который часто вставляете, в разделе Параметры › Шаблоны или выберите «Сохранить как шаблон» у любого элемента.</value></data>
+  <data name="Menu_Paste" xml:space="preserve"><value>Вставить</value></data>
+  <data name="Menu_PastePlain" xml:space="preserve"><value>Вставить как обычный текст</value></data>
+  <data name="Menu_Show" xml:space="preserve"><value>Показать</value></data>
+  <data name="Menu_Pin" xml:space="preserve"><value>Закрепить</value></data>
+  <data name="Menu_Unpin" xml:space="preserve"><value>Открепить</value></data>
+  <data name="Menu_Rename" xml:space="preserve"><value>Переименовать…</value></data>
+  <data name="Menu_MarkSensitive" xml:space="preserve"><value>Пометить как конфиденциальное</value></data>
+  <data name="Menu_NotSensitive" xml:space="preserve"><value>Не конфиденциальное</value></data>
+  <data name="Menu_SaveSnippet" xml:space="preserve"><value>Сохранить как шаблон</value></data>
+  <data name="Menu_Delete" xml:space="preserve"><value>Удалить</value></data>
+  <data name="Rename_Title" xml:space="preserve"><value>Переименовать</value></data>
+  <data name="Rename_Placeholder" xml:space="preserve"><value>Название на карточке</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Отмена</value></data>
+  <data name="Save" xml:space="preserve"><value>Сохранить</value></data>
+  <data name="Close" xml:space="preserve"><value>Закрыть</value></data>
+  <data name="Continue" xml:space="preserve"><value>Продолжить</value></data>
+  <data name="Unlock_Title" xml:space="preserve"><value>Разблокировка конфиденциальных элементов</value></data>
+  <data name="Unlock_Button" xml:space="preserve"><value>Разблокировать</value></data>
+  <data name="Unlock_Body" xml:space="preserve"><value>Введите код-пароль, чтобы видеть и вставлять конфиденциальные элементы.</value></data>
+  <data name="Passcode" xml:space="preserve"><value>Код-пароль</value></data>
+  <data name="Passcode_SetUpTitle" xml:space="preserve"><value>Настройка код-пароля</value></data>
+  <data name="Passcode_ChangeTitle" xml:space="preserve"><value>Изменение код-пароля</value></data>
+  <data name="Passcode_Body" xml:space="preserve"><value>Конфиденциальные элементы шифруются этим кодом. Используйте не менее 6 символов. Если вы его забудете, защищённые элементы восстановить не получится.</value></data>
+  <data name="Passcode_Current" xml:space="preserve"><value>Текущий код-пароль</value></data>
+  <data name="Passcode_New" xml:space="preserve"><value>Новый код-пароль</value></data>
+  <data name="Passcode_Confirm" xml:space="preserve"><value>Подтвердите код-пароль</value></data>
+  <data name="SyncPassphrase_CreateTitle" xml:space="preserve"><value>Создание парольной фразы синхронизации</value></data>
+  <data name="SyncPassphrase_EnterTitle" xml:space="preserve"><value>Введите парольную фразу синхронизации</value></data>
+  <data name="SyncPassphrase" xml:space="preserve"><value>Парольная фраза синхронизации</value></data>
+  <data name="SyncPassphrase_Confirm" xml:space="preserve"><value>Подтвердите парольную фразу</value></data>
+  <data name="SyncPassphrase_CreateBody" xml:space="preserve"><value>Данные шифруются этой парольной фразой перед отправкой. Её нужно ввести один раз на каждом устройстве. Используйте не менее 8 символов и храните её в надёжном месте: восстановить её невозможно.</value></data>
+  <data name="SyncPassphrase_EnterBody" xml:space="preserve"><value>В этом хранилище уже есть данные Copiera. Введите парольную фразу, которую вы задали на другом устройстве.</value></data>
+  <data name="Snippet_NewTitle" xml:space="preserve"><value>Новый шаблон</value></data>
+  <data name="Snippet_EditTitle" xml:space="preserve"><value>Изменение шаблона</value></data>
+  <data name="Snippet_Name" xml:space="preserve"><value>Название</value></data>
+  <data name="Snippet_Text" xml:space="preserve"><value>Текст</value></data>
+  <data name="Snippet_Keyword" xml:space="preserve"><value>Ключевое слово (необязательно)</value></data>
+  <data name="Snippet_KeywordPlaceholder" xml:space="preserve"><value>Например, ;адр</value></data>
+  <data name="Snippet_Placeholders" xml:space="preserve"><value>Текст может содержать {{date}}, {{time}}, {{datetime}}, {{clipboard}} и {{cursor}}.</value></data>
+  <data name="Confirm_ClearTitle" xml:space="preserve"><value>Очистить историю буфера обмена?</value></data>
+  <data name="Confirm_ClearBody" xml:space="preserve"><value>Всё, кроме закреплённых элементов и шаблонов, будет удалено с этого компьютера и с синхронизированных устройств.</value></data>
+  <data name="Confirm_ResetTitle" xml:space="preserve"><value>Сбросить код-пароль?</value></data>
+  <data name="Confirm_ResetBody" xml:space="preserve"><value>Все защищённые элементы будут удалены. Затем можно будет настроить новый код-пароль.</value></data>
+  <data name="Preview_Title" xml:space="preserve"><value>Элемент</value></data>
+  <data name="Shortcut_Title" xml:space="preserve"><value>Сочетание клавиш для истории буфера обмена</value></data>
+  <data name="Shortcut_Reset" xml:space="preserve"><value>По умолчанию</value></data>
+  <data name="Shortcut_Prompt" xml:space="preserve"><value>Нажмите новое сочетание клавиш</value></data>
+  <data name="Shortcut_Hint" xml:space="preserve"><value>Используйте Ctrl, Alt или Win с буквой, цифрой, F-клавишей или пробелом. Win+V зарезервировано для журнала буфера обмена Windows.</value></data>
+  <data name="About_Versions" xml:space="preserve"><value>Версия {0} · ядро {1}</value></data>
+  <data name="AppDescription" xml:space="preserve"><value>История буфера обмена с шаблонами, защитой секретов и приватной синхронизацией.</value></data>
+</root>

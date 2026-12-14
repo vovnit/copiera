@@ -1,0 +1,254 @@
+# XcodeGen spec — run `xcodegen` in this folder after `scripts/build-apple.sh`.
+# The generated Copiera.xcodeproj is not checked in.
+name: Copiera
+options:
+  bundleIdPrefix: io.github.vovnit
+  developmentLanguage: en
+  deploymentTarget:
+    macOS: "26.0"
+    iOS: "26.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    MARKETING_VERSION: 0.1.0
+    CURRENT_PROJECT_VERSION: 1
+    SWIFT_VERSION: "6.0"
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+    DEVELOPMENT_TEAM: "" # set yours, or pass DEVELOPMENT_TEAM=… to xcodebuild
+
+packages:
+  CopieraKit:
+    path: CopieraKit
+
+targets:
+  Copiera-macOS:
+    type: application
+    platform: macOS
+    sources: [macOS, Shared]
+    dependencies:
+      - package: CopieraKit
+        product: CopieraKit
+    info:
+      path: macOS/Info.plist
+      properties:
+        CFBundleDisplayName: Copiera
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSUIElement: true
+        LSApplicationCategoryType: public.app-category.productivity
+        NSHumanReadableCopyright: "© Copiera contributors"
+    entitlements:
+      path: macOS/Copiera.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.network.client: true
+        com.apple.security.files.user-selected.read-only: true
+        com.apple.security.application-groups: [group.io.github.vovnit.copiera]
+        com.apple.developer.icloud-container-identifiers: [iCloud.io.github.vovnit.copiera]
+        com.apple.developer.ubiquity-container-identifiers: [iCloud.io.github.vovnit.copiera]
+        com.apple.developer.icloud-services: [CloudDocuments]
+        keychain-access-groups: [$(AppIdentifierPrefix)io.github.vovnit.copiera]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.vovnit.copiera
+        PRODUCT_NAME: Copiera
+        ENABLE_HARDENED_RUNTIME: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+
+  # App Store build. Everything both iOS apps share is in the iOSApp template below.
+  Copiera-iOS:
+    templates: [iOSApp]
+    info:
+      path: iOS/Info.plist
+    entitlements:
+      path: iOS/Copiera.entitlements
+      properties:
+        com.apple.developer.icloud-container-identifiers: [iCloud.io.github.vovnit.copiera]
+        com.apple.developer.ubiquity-container-identifiers: [iCloud.io.github.vovnit.copiera]
+        com.apple.developer.icloud-services: [CloudDocuments]
+        keychain-access-groups: [$(AppIdentifierPrefix)io.github.vovnit.copiera]
+
+  # Sideload build (AltStore, SideStore, Xcode with your own team): adds background clipboard
+  # capture the way Clip does it, with private API and a location keep-alive that App Review
+  # rejects. Its code is in iOS-Sideload/ and behind `#if COPIERA_SIDELOAD`; the App Store target
+  # never compiles it. No iCloud entitlement, which free developer accounts can't use: sync goes
+  # through WebDAV or a folder. See README.md › Sideload build.
+  Copiera-iOS-Sideload:
+    templates: [iOSApp]
+    sources:
+      - path: iOS-Sideload
+        excludes:
+          - Info.plist
+          - "*.entitlements"
+    dependencies:
+      - target: CopieraClipboardReader
+    info:
+      path: iOS-Sideload/Info.plist
+      properties:
+        UIBackgroundModes: [location]
+        NSLocationWhenInUseUsageDescription: Copiera uses low-precision location only to keep running in the background and notice new copies. Your location is never stored or sent.
+        NSLocationAlwaysAndWhenInUseUsageDescription: Choose Always so Copiera keeps noticing new copies after restarts. Your location is never stored or sent.
+        NSLocationDefaultAccuracyReduced: true
+        # AltStore and SideStore rewrite App Group IDs when they re-sign and list the new ones here.
+        ALTAppGroups: [group.io.github.vovnit.copiera]
+    entitlements:
+      path: iOS-Sideload/Copiera.entitlements
+    settings:
+      base:
+        PRODUCT_NAME: CopieraSideload
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) COPIERA_SIDELOAD
+
+  CopieraShare:
+    type: app-extension
+    platform: iOS
+    sources: [ShareExtension, Shared]
+    dependencies:
+      - package: CopieraKit
+        product: CopieraShared
+    info:
+      path: ShareExtension/Info.plist
+      properties:
+        CFBundleDisplayName: Copiera
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        ALTAppGroups: [group.io.github.vovnit.copiera] # rewritten by AltStore / SideStore
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShareViewController
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsText: true
+              NSExtensionActivationSupportsWebURLWithMaxCount: 1
+              NSExtensionActivationSupportsImageWithMaxCount: 10
+    entitlements:
+      path: ShareExtension/CopieraShare.entitlements
+      properties:
+        com.apple.security.application-groups: [group.io.github.vovnit.copiera]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.vovnit.copiera.share
+        TARGETED_DEVICE_FAMILY: "1,2"
+
+  # The history keyboard, in both iOS apps. It reads a snapshot the app writes into the App Group
+  # (KeyboardSnapshot), so it needs Full Access for the history; without it, it types the date
+  # and time. It never opens the database and has no network code.
+  CopieraKeyboard:
+    type: app-extension
+    platform: iOS
+    sources: [Keyboard, Shared]
+    dependencies:
+      - package: CopieraKit
+        product: CopieraShared
+    info:
+      path: Keyboard/Info.plist
+      properties:
+        CFBundleDisplayName: Copiera
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        ALTAppGroups: [group.io.github.vovnit.copiera]
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.keyboard-service
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).KeyboardViewController
+          NSExtensionAttributes:
+            PrimaryLanguage: mul
+            IsASCIICapable: false
+            PrefersRightToLeft: false
+            RequestsOpenAccess: true
+    entitlements:
+      path: Keyboard/CopieraKeyboard.entitlements
+      properties:
+        com.apple.security.application-groups: [group.io.github.vovnit.copiera]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.vovnit.copiera.keyboard
+        TARGETED_DEVICE_FAMILY: "1,2"
+
+  # Sideload only: expanding Copiera's "Clipboard Changed" notification starts this extension,
+  # which iOS treats as foreground, so it may read the clipboard. It saves into the App Group
+  # inbox like the share extension.
+  CopieraClipboardReader:
+    type: app-extension
+    platform: iOS
+    sources: [ClipboardReader, Shared]
+    dependencies:
+      - package: CopieraKit
+        product: CopieraShared
+    info:
+      path: ClipboardReader/Info.plist
+      properties:
+        CFBundleDisplayName: Copiera
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        ALTAppGroups: [group.io.github.vovnit.copiera]
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.usernotifications.content-extension
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).NotificationViewController
+          NSExtensionAttributes:
+            UNNotificationExtensionCategory: io.github.vovnit.copiera.clipboard-changed
+            UNNotificationExtensionDefaultContentHidden: true
+            UNNotificationExtensionInitialContentSizeRatio: 0.15
+    entitlements:
+      path: ClipboardReader/CopieraClipboardReader.entitlements
+      properties:
+        com.apple.security.application-groups: [group.io.github.vovnit.copiera]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.vovnit.copiera.reader
+        TARGETED_DEVICE_FAMILY: "1,2"
+
+targetTemplates:
+  iOSApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: iOS
+        excludes:
+          - Info.plist
+          - "*.entitlements"
+      - Shared
+    dependencies:
+      - package: CopieraKit
+        product: CopieraKit
+      - target: CopieraShare
+      - target: CopieraKeyboard
+    info:
+      properties:
+        CFBundleDisplayName: Copiera
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UIBackgroundModes: [fetch]
+        BGTaskSchedulerPermittedIdentifiers: [io.github.vovnit.copiera.refresh]
+        NSFaceIDUsageDescription: Unlock sensitive clipboard items with Face ID.
+        ITSAppUsesNonExemptEncryption: false
+    entitlements:
+      properties:
+        com.apple.security.application-groups: [group.io.github.vovnit.copiera]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.vovnit.copiera
+        PRODUCT_NAME: Copiera
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+
+schemes:
+  Copiera-macOS:
+    build:
+      targets: { Copiera-macOS: all }
+  Copiera-iOS:
+    build:
+      targets: { Copiera-iOS: all, CopieraShare: all, CopieraKeyboard: all }
+  Copiera-iOS-Sideload:
+    build:
+      targets: { Copiera-iOS-Sideload: all, CopieraShare: all, CopieraKeyboard: all, CopieraClipboardReader: all }

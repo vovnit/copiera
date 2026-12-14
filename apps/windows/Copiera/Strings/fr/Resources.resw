@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve"><value>Rechercher dans l’historique</value></data>
+  <data name="SearchBox.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Rechercher dans l’historique</value></data>
+  <data name="SettingsButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Paramètres (Ctrl+,)</value></data>
+  <data name="SettingsButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Paramètres</value></data>
+  <data name="CardList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Historique du presse-papiers</value></data>
+  <data name="SnippetList.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Extraits</value></data>
+  <data name="SettingsWindowTitle.Text" xml:space="preserve"><value>Paramètres de Copiera</value></data>
+  <data name="Nav_General.Content" xml:space="preserve"><value>Général</value></data>
+  <data name="Nav_History.Content" xml:space="preserve"><value>Historique</value></data>
+  <data name="Nav_Privacy.Content" xml:space="preserve"><value>Confidentialité et sécurité</value></data>
+  <data name="Nav_Sync.Content" xml:space="preserve"><value>Synchronisation</value></data>
+  <data name="Nav_Snippets.Content" xml:space="preserve"><value>Extraits</value></data>
+  <data name="Nav_About.Content" xml:space="preserve"><value>À propos</value></data>
+  <data name="ShortcutError.Title" xml:space="preserve"><value>Raccourci indisponible</value></data>
+  <data name="ShortcutError.Message" xml:space="preserve"><value>Une autre application utilise déjà ce raccourci. Choisissez-en un autre.</value></data>
+  <data name="Settings_Shortcut.Header" xml:space="preserve"><value>Ouvrir l’historique du presse-papiers</value></data>
+  <data name="Settings_Shortcut.Description" xml:space="preserve"><value>Le raccourci clavier qui affiche le panneau depuis n’importe quelle application</value></data>
+  <data name="Settings_PasteDirectly.Header" xml:space="preserve"><value>Coller l’élément choisi</value></data>
+  <data name="Settings_PasteDirectly.Description" xml:space="preserve"><value>Le coller dans l’application que vous utilisiez. Si cette option est désactivée, l’élément est seulement copié.</value></data>
+  <data name="Settings_PastePlainText.Header" xml:space="preserve"><value>Coller en texte brut</value></data>
+  <data name="Settings_PastePlainText.Description" xml:space="preserve"><value>Sans mise en forme. Maintenez Maj en choisissant un élément pour faire l’inverse.</value></data>
+  <data name="Settings_LaunchAtLogin.Header" xml:space="preserve"><value>Lancer au démarrage de Windows</value></data>
+  <data name="Settings_LaunchAtLogin.Description" xml:space="preserve"><value>Continuer d’enregistrer le presse-papiers après votre connexion</value></data>
+  <data name="Settings_Capture.Header" xml:space="preserve"><value>Enregistrer l’historique du presse-papiers</value></data>
+  <data name="Settings_Capture.Description" xml:space="preserve"><value>Désactivez pour suspendre l’enregistrement. Vous pouvez aussi le suspendre depuis l’icône de la zone de notification.</value></data>
+  <data name="Settings_Retention.Header" xml:space="preserve"><value>Conserver les éléments pendant</value></data>
+  <data name="Settings_Retention.Description" xml:space="preserve"><value>Les éléments épinglés et les extraits sont toujours conservés</value></data>
+  <data name="Settings_MaxItems.Header" xml:space="preserve"><value>Nombre maximal d’éléments</value></data>
+  <data name="Settings_MaxItems.Description" xml:space="preserve"><value>Les éléments non épinglés les plus anciens sont supprimés en premier</value></data>
+  <data name="Settings_MaxImage.Header" xml:space="preserve"><value>Taille maximale des images (Mo)</value></data>
+  <data name="Settings_MaxImage.Description" xml:space="preserve"><value>Les images plus grandes ne sont pas enregistrées</value></data>
+  <data name="Settings_IgnoreConcealed.Header" xml:space="preserve"><value>Ignorer les éléments que les applications marquent comme privés</value></data>
+  <data name="Settings_IgnoreConcealed.Description" xml:space="preserve"><value>Les gestionnaires de mots de passe marquent ce qu’ils copient. Laissez activé pour ne jamais l’enregistrer.</value></data>
+  <data name="Settings_ExcludedApps.Header" xml:space="preserve"><value>Applications ignorées</value></data>
+  <data name="Settings_ExcludedApps.Description" xml:space="preserve"><value>Rien de ce qui est copié dans ces applications n’est enregistré</value></data>
+  <data name="RemoveButton.Content" xml:space="preserve"><value>Retirer</value></data>
+  <data name="NewApp.PlaceholderText" xml:space="preserve"><value>Nom du programme, par exemple keepassxc.exe</value></data>
+  <data name="NewApp.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Programme à ignorer</value></data>
+  <data name="AddButton.Content" xml:space="preserve"><value>Ajouter</value></data>
+  <data name="Settings_ClearHistory.Header" xml:space="preserve"><value>Effacer l’historique</value></data>
+  <data name="Settings_ClearHistory.Description" xml:space="preserve"><value>Tout supprimer sauf les éléments épinglés et les extraits</value></data>
+  <data name="ClearButton.Content" xml:space="preserve"><value>Effacer</value></data>
+  <data name="Settings_DetectSensitive.Header" xml:space="preserve"><value>Détecter les contenus sensibles</value></data>
+  <data name="Settings_DetectSensitive.Description" xml:space="preserve"><value>Les mots de passe, numéros de carte, IBAN, clés et jetons sont masqués dans l’historique</value></data>
+  <data name="Settings_Passcode.Header" xml:space="preserve"><value>Code d’accès</value></data>
+  <data name="Settings_Passcode.Description" xml:space="preserve"><value>Chiffre les éléments sensibles. Il vous faut ce code, ou Windows Hello, pour les voir ou les coller.</value></data>
+  <data name="LockButton.Content" xml:space="preserve"><value>Verrouiller</value></data>
+  <data name="ChangePasscodeButton.Content" xml:space="preserve"><value>Modifier</value></data>
+  <data name="SetUpPasscodeButton.Content" xml:space="preserve"><value>Configurer</value></data>
+  <data name="Settings_Hello.Header" xml:space="preserve"><value>Déverrouiller avec Windows Hello</value></data>
+  <data name="Settings_Hello.Description" xml:space="preserve"><value>Utilisez votre visage, votre empreinte digitale ou votre code PIN au lieu du code d’accès</value></data>
+  <data name="Settings_AutoLock.Header" xml:space="preserve"><value>Verrouiller après</value></data>
+  <data name="Settings_AutoLock.Description" xml:space="preserve"><value>Durée sans utiliser d’élément sensible avant que le code d’accès soit de nouveau demandé</value></data>
+  <data name="Settings_UnprotectedTtl.Header" xml:space="preserve"><value>Sans code d’accès, conserver les éléments sensibles pendant</value></data>
+  <data name="Settings_UnprotectedTtl.Description" xml:space="preserve"><value>Les éléments sensibles non chiffrés sont supprimés après ce délai</value></data>
+  <data name="Settings_ResetVault.Header" xml:space="preserve"><value>Code d’accès oublié ?</value></data>
+  <data name="Settings_ResetVault.Description" xml:space="preserve"><value>Le réinitialiser et supprimer tous les éléments protégés</value></data>
+  <data name="ResetButton.Content" xml:space="preserve"><value>Réinitialiser</value></data>
+  <data name="Sync_Intro.Text" xml:space="preserve"><value>Synchronisez l’historique et les extraits entre vos appareils via votre propre stockage. Tout est chiffré avec votre phrase secrète de synchronisation avant de quitter ce PC.</value></data>
+  <data name="Settings_SyncProvider.Header" xml:space="preserve"><value>Synchroniser via</value></data>
+  <data name="Settings_SyncProvider.Description" xml:space="preserve"><value>Un serveur WebDAV (Nextcloud, ownCloud, un NAS) ou un dossier qu’une autre application synchronise</value></data>
+  <data name="Settings_WebDavUrl.Header" xml:space="preserve"><value>Adresse du serveur</value></data>
+  <data name="Settings_WebDavUrl.Description" xml:space="preserve"><value>Pour Nextcloud : https://cloud.example.com/remote.php/dav/files/UTILISATEUR/</value></data>
+  <data name="Settings_WebDavUser.Header" xml:space="preserve"><value>Nom d’utilisateur</value></data>
+  <data name="Settings_WebDavPassword.Header" xml:space="preserve"><value>Mot de passe</value></data>
+  <data name="Settings_WebDavPassword.Description" xml:space="preserve"><value>Utilisez un mot de passe d’application si votre serveur le permet. Il est stocké chiffré.</value></data>
+  <data name="Settings_SyncFolder.Header" xml:space="preserve"><value>Dossier</value></data>
+  <data name="BrowseButton.Content" xml:space="preserve"><value>Parcourir…</value></data>
+  <data name="Settings_SyncImages.Header" xml:space="preserve"><value>Synchroniser les images</value></data>
+  <data name="Settings_SyncImages.Description" xml:space="preserve"><value>Utilise plus d’espace de stockage et de données</value></data>
+  <data name="Settings_SyncSensitive.Header" xml:space="preserve"><value>Synchroniser les éléments sensibles</value></data>
+  <data name="Settings_SyncSensitive.Description" xml:space="preserve"><value>Ils restent chiffrés avec votre code d’accès sur chaque appareil</value></data>
+  <data name="Settings_SyncInterval.Header" xml:space="preserve"><value>Fréquence de synchronisation</value></data>
+  <data name="Settings_SyncNow.Header" xml:space="preserve"><value>Synchroniser maintenant</value></data>
+  <data name="SyncNowButton.Content" xml:space="preserve"><value>Synchroniser</value></data>
+  <data name="Snippets_Intro.Text" xml:space="preserve"><value>Les textes que vous collez souvent. Retrouvez-les dans l’onglet Extraits du panneau. Ils peuvent contenir {{date}}, {{time}}, {{clipboard}} et {{cursor}}.</value></data>
+  <data name="NewSnippetButton.Content" xml:space="preserve"><value>Nouvel extrait</value></data>
+  <data name="DeleteSnippetButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Supprimer l’extrait</value></data>
+  <data name="DeleteSnippetButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Supprimer</value></data>
+  <data name="Settings_Version.Header" xml:space="preserve"><value>Copiera</value></data>
+  <data name="Settings_Source.Header" xml:space="preserve"><value>Code source</value></data>
+  <data name="Settings_Source.Description" xml:space="preserve"><value>Signaler un problème ou voir comment fonctionne Copiera</value></data>
+  <data name="About_Privacy.Text" xml:space="preserve"><value>Votre historique du presse-papiers reste sur ce PC. Il n’est envoyé nulle part, sauf si vous activez la synchronisation, et alors uniquement chiffré de bout en bout vers le stockage de votre choix.</value></data>
+  <data name="Filter_All" xml:space="preserve"><value>Tout</value></data>
+  <data name="Filter_Pinned" xml:space="preserve"><value>Épinglés</value></data>
+  <data name="Filter_Text" xml:space="preserve"><value>Texte</value></data>
+  <data name="Filter_Links" xml:space="preserve"><value>Liens</value></data>
+  <data name="Filter_Code" xml:space="preserve"><value>Code</value></data>
+  <data name="Filter_Images" xml:space="preserve"><value>Images</value></data>
+  <data name="Filter_Files" xml:space="preserve"><value>Fichiers</value></data>
+  <data name="Filter_Colors" xml:space="preserve"><value>Couleurs</value></data>
+  <data name="Filter_Sensitive" xml:space="preserve"><value>Sensibles</value></data>
+  <data name="Filter_Snippets" xml:space="preserve"><value>Extraits</value></data>
+  <data name="Category_Text" xml:space="preserve"><value>Texte</value></data>
+  <data name="Category_Link" xml:space="preserve"><value>Lien</value></data>
+  <data name="Category_Code" xml:space="preserve"><value>Code</value></data>
+  <data name="Category_Color" xml:space="preserve"><value>Couleur</value></data>
+  <data name="Category_Email" xml:space="preserve"><value>E-mail</value></data>
+  <data name="Category_Phone" xml:space="preserve"><value>Numéro de téléphone</value></data>
+  <data name="Category_Image" xml:space="preserve"><value>Image</value></data>
+  <data name="Category_File" xml:space="preserve"><value>Fichiers</value></data>
+  <data name="Sensitive_Concealed" xml:space="preserve"><value>Privé</value></data>
+  <data name="Sensitive_Password" xml:space="preserve"><value>Mot de passe</value></data>
+  <data name="Sensitive_PaymentCard" xml:space="preserve"><value>Numéro de carte</value></data>
+  <data name="Sensitive_Iban" xml:space="preserve"><value>IBAN</value></data>
+  <data name="Sensitive_PrivateKey" xml:space="preserve"><value>Clé privée</value></data>
+  <data name="Sensitive_ApiToken" xml:space="preserve"><value>Jeton d’API</value></data>
+  <data name="Sensitive_Jwt" xml:space="preserve"><value>Jeton d’accès</value></data>
+  <data name="Sensitive_Credentials" xml:space="preserve"><value>Identifiants</value></data>
+  <data name="Sensitive_UserMarked" xml:space="preserve"><value>Sensible</value></data>
+  <data name="Retention_Day" xml:space="preserve"><value>1 jour</value></data>
+  <data name="Retention_Week" xml:space="preserve"><value>1 semaine</value></data>
+  <data name="Retention_Month" xml:space="preserve"><value>1 mois</value></data>
+  <data name="Retention_ThreeMonths" xml:space="preserve"><value>3 mois</value></data>
+  <data name="Retention_Year" xml:space="preserve"><value>1 an</value></data>
+  <data name="Retention_Forever" xml:space="preserve"><value>Toujours</value></data>
+  <data name="Time_JustNow" xml:space="preserve"><value>À l’instant</value></data>
+  <data name="Time_Minutes" xml:space="preserve"><value>Il y a {0} min</value></data>
+  <data name="Time_Hours" xml:space="preserve"><value>Il y a {0} h</value></data>
+  <data name="Time_Yesterday" xml:space="preserve"><value>Hier</value></data>
+  <data name="Error_Title" xml:space="preserve"><value>Un problème est survenu</value></data>
+  <data name="Error_Locked" xml:space="preserve"><value>Déverrouillez pour utiliser les éléments sensibles</value></data>
+  <data name="Error_NoPasscode" xml:space="preserve"><value>Configurez d’abord un code d’accès</value></data>
+  <data name="Error_RateLimited" xml:space="preserve"><value>Trop de tentatives. Réessayez dans {0} s.</value></data>
+  <data name="Error_WrongPasscode" xml:space="preserve"><value>Code d’accès incorrect</value></data>
+  <data name="Error_WeakPasscode" xml:space="preserve"><value>Utilisez au moins 6 caractères</value></data>
+  <data name="Error_WrongSyncPassphrase" xml:space="preserve"><value>Phrase secrète de synchronisation incorrecte</value></data>
+  <data name="Error_SyncPassphraseRequired" xml:space="preserve"><value>Saisissez votre phrase secrète de synchronisation pour continuer</value></data>
+  <data name="Error_SyncOff" xml:space="preserve"><value>La synchronisation est désactivée</value></data>
+  <data name="Error_Network" xml:space="preserve"><value>Impossible de joindre le serveur : {0}</value></data>
+  <data name="Error_NotFound" xml:space="preserve"><value>Cet élément n’existe plus</value></data>
+  <data name="Error_HelloReset" xml:space="preserve"><value>Windows Hello a changé. Utilisez votre code d’accès, puis réactivez Windows Hello.</value></data>
+  <data name="Error_ShortcutTaken" xml:space="preserve"><value>Une autre application utilise déjà ce raccourci</value></data>
+  <data name="Error_PasscodesDiffer" xml:space="preserve"><value>Les codes d’accès ne correspondent pas</value></data>
+  <data name="Error_PassphrasesDiffer" xml:space="preserve"><value>Les phrases secrètes ne correspondent pas</value></data>
+  <data name="Error_Input_Shortcut" xml:space="preserve"><value>Utilisez Ctrl, Alt ou Win avec une touche</value></data>
+  <data name="Error_Input_NotText" xml:space="preserve"><value>Seuls les éléments texte le permettent</value></data>
+  <data name="Error_Input_VaultAlreadySetUp" xml:space="preserve"><value>Un code d’accès est déjà configuré</value></data>
+  <data name="Error_Input_EmptySnippet" xml:space="preserve"><value>Saisissez le texte de l’extrait</value></data>
+  <data name="Error_Input_KeywordSpaces" xml:space="preserve"><value>Les mots-clés ne peuvent pas contenir d’espaces</value></data>
+  <data name="Error_Input_KeywordTaken" xml:space="preserve"><value>Le mot-clé « {0} » est déjà utilisé par « {1} »</value></data>
+  <data name="Error_Input_WebDavUrl" xml:space="preserve"><value>Saisissez une adresse de serveur qui commence par https://</value></data>
+  <data name="Error_Input_UnsafePath" xml:space="preserve"><value>Les données synchronisées sont endommagées</value></data>
+  <data name="Error_Input_SecretStore" xml:space="preserve"><value>Windows n’a pas pu stocker le secret de façon sécurisée</value></data>
+  <data name="Notice_SnippetSaved" xml:space="preserve"><value>Enregistré comme extrait</value></data>
+  <data name="Pinned" xml:space="preserve"><value>Épinglé</value></data>
+  <data name="Unlimited" xml:space="preserve"><value>Illimité</value></data>
+  <data name="Items_One" xml:space="preserve"><value>{0:N0} élément</value></data>
+  <data name="Items_Other" xml:space="preserve"><value>{0:N0} éléments</value></data>
+  <data name="AutoLock_Never" xml:space="preserve"><value>Jamais</value></data>
+  <data name="Duration_Minutes_One" xml:space="preserve"><value>{0} minute</value></data>
+  <data name="Duration_Minutes_Other" xml:space="preserve"><value>{0} minutes</value></data>
+  <data name="Duration_Hours_One" xml:space="preserve"><value>{0} heure</value></data>
+  <data name="Duration_Hours_Other" xml:space="preserve"><value>{0} heures</value></data>
+  <data name="Duration_Days_One" xml:space="preserve"><value>{0} jour</value></data>
+  <data name="Duration_Days_Other" xml:space="preserve"><value>{0} jours</value></data>
+  <data name="Sync_Syncing" xml:space="preserve"><value>Synchronisation…</value></data>
+  <data name="Sync_NeedsPassphrase" xml:space="preserve"><value>Saisissez votre phrase secrète de synchronisation pour commencer</value></data>
+  <data name="Sync_Failed" xml:space="preserve"><value>La dernière synchronisation a échoué</value></data>
+  <data name="Sync_Last" xml:space="preserve"><value>Dernière synchronisation : {0}</value></data>
+  <data name="Sync_Off" xml:space="preserve"><value>Ne pas synchroniser</value></data>
+  <data name="Sync_WebDav" xml:space="preserve"><value>WebDAV</value></data>
+  <data name="Sync_Folder" xml:space="preserve"><value>Dossier</value></data>
+  <data name="Tray_Open" xml:space="preserve"><value>Ouvrir l’historique du presse-papiers	{0}</value></data>
+  <data name="Tray_Pause" xml:space="preserve"><value>Suspendre l’enregistrement</value></data>
+  <data name="Tray_Settings" xml:space="preserve"><value>Paramètres</value></data>
+  <data name="Tray_Quit" xml:space="preserve"><value>Quitter Copiera</value></data>
+  <data name="Tray_Tooltip" xml:space="preserve"><value>Copiera – {0} pour ouvrir</value></data>
+  <data name="Tray_TooltipPaused" xml:space="preserve"><value>Copiera – enregistrement suspendu</value></data>
+  <data name="Empty_HistoryTitle" xml:space="preserve"><value>Rien de copié pour l’instant</value></data>
+  <data name="Empty_HistoryBody" xml:space="preserve"><value>Copiez quelque chose dans n’importe quelle application et il apparaîtra ici.</value></data>
+  <data name="Empty_SearchTitle" xml:space="preserve"><value>Aucun élément correspondant</value></data>
+  <data name="Empty_SearchBody" xml:space="preserve"><value>Essayez d’autres mots ou un autre filtre.</value></data>
+  <data name="Empty_SnippetsTitle" xml:space="preserve"><value>Aucun extrait pour l’instant</value></data>
+  <data name="Empty_SnippetsBody" xml:space="preserve"><value>Ajoutez les textes que vous collez souvent dans Paramètres › Extraits, ou choisissez Enregistrer comme extrait sur un élément.</value></data>
+  <data name="Menu_Paste" xml:space="preserve"><value>Coller</value></data>
+  <data name="Menu_PastePlain" xml:space="preserve"><value>Coller en texte brut</value></data>
+  <data name="Menu_Show" xml:space="preserve"><value>Afficher</value></data>
+  <data name="Menu_Pin" xml:space="preserve"><value>Épingler</value></data>
+  <data name="Menu_Unpin" xml:space="preserve"><value>Désépingler</value></data>
+  <data name="Menu_Rename" xml:space="preserve"><value>Renommer…</value></data>
+  <data name="Menu_MarkSensitive" xml:space="preserve"><value>Marquer comme sensible</value></data>
+  <data name="Menu_NotSensitive" xml:space="preserve"><value>Non sensible</value></data>
+  <data name="Menu_SaveSnippet" xml:space="preserve"><value>Enregistrer comme extrait</value></data>
+  <data name="Menu_Delete" xml:space="preserve"><value>Supprimer</value></data>
+  <data name="Rename_Title" xml:space="preserve"><value>Renommer</value></data>
+  <data name="Rename_Placeholder" xml:space="preserve"><value>Nom affiché sur la carte</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Annuler</value></data>
+  <data name="Save" xml:space="preserve"><value>Enregistrer</value></data>
+  <data name="Close" xml:space="preserve"><value>Fermer</value></data>
+  <data name="Continue" xml:space="preserve"><value>Continuer</value></data>
+  <data name="Unlock_Title" xml:space="preserve"><value>Déverrouiller les éléments sensibles</value></data>
+  <data name="Unlock_Button" xml:space="preserve"><value>Déverrouiller</value></data>
+  <data name="Unlock_Body" xml:space="preserve"><value>Saisissez votre code d’accès pour voir et coller les éléments sensibles.</value></data>
+  <data name="Passcode" xml:space="preserve"><value>Code d’accès</value></data>
+  <data name="Passcode_SetUpTitle" xml:space="preserve"><value>Configurer un code d’accès</value></data>
+  <data name="Passcode_ChangeTitle" xml:space="preserve"><value>Modifier le code d’accès</value></data>
+  <data name="Passcode_Body" xml:space="preserve"><value>Les éléments sensibles sont chiffrés avec ce code. Utilisez au moins 6 caractères. Si vous l’oubliez, les éléments protégés ne pourront pas être récupérés.</value></data>
+  <data name="Passcode_Current" xml:space="preserve"><value>Code d’accès actuel</value></data>
+  <data name="Passcode_New" xml:space="preserve"><value>Nouveau code d’accès</value></data>
+  <data name="Passcode_Confirm" xml:space="preserve"><value>Confirmer le code d’accès</value></data>
+  <data name="SyncPassphrase_CreateTitle" xml:space="preserve"><value>Créer une phrase secrète de synchronisation</value></data>
+  <data name="SyncPassphrase_EnterTitle" xml:space="preserve"><value>Saisissez votre phrase secrète de synchronisation</value></data>
+  <data name="SyncPassphrase" xml:space="preserve"><value>Phrase secrète de synchronisation</value></data>
+  <data name="SyncPassphrase_Confirm" xml:space="preserve"><value>Confirmer la phrase secrète</value></data>
+  <data name="SyncPassphrase_CreateBody" xml:space="preserve"><value>Vos données sont chiffrées avec cette phrase secrète avant leur envoi. Vous la saisirez une fois sur chaque appareil. Utilisez au moins 8 caractères et conservez-la en lieu sûr : elle ne peut pas être récupérée.</value></data>
+  <data name="SyncPassphrase_EnterBody" xml:space="preserve"><value>Ce stockage contient déjà des données Copiera. Saisissez la phrase secrète choisie sur votre autre appareil.</value></data>
+  <data name="Snippet_NewTitle" xml:space="preserve"><value>Nouvel extrait</value></data>
+  <data name="Snippet_EditTitle" xml:space="preserve"><value>Modifier l’extrait</value></data>
+  <data name="Snippet_Name" xml:space="preserve"><value>Nom</value></data>
+  <data name="Snippet_Text" xml:space="preserve"><value>Texte</value></data>
+  <data name="Snippet_Keyword" xml:space="preserve"><value>Mot-clé (facultatif)</value></data>
+  <data name="Snippet_KeywordPlaceholder" xml:space="preserve"><value>Par exemple ;adr</value></data>
+  <data name="Snippet_Placeholders" xml:space="preserve"><value>Le texte peut contenir {{date}}, {{time}}, {{datetime}}, {{clipboard}} et {{cursor}}.</value></data>
+  <data name="Confirm_ClearTitle" xml:space="preserve"><value>Effacer l’historique du presse-papiers ?</value></data>
+  <data name="Confirm_ClearBody" xml:space="preserve"><value>Tout est supprimé de ce PC, sauf les éléments épinglés et les extraits. Les appareils synchronisés le suppriment aussi.</value></data>
+  <data name="Confirm_ResetTitle" xml:space="preserve"><value>Réinitialiser le code d’accès ?</value></data>
+  <data name="Confirm_ResetBody" xml:space="preserve"><value>Tous les éléments protégés sont supprimés. Vous pourrez ensuite configurer un nouveau code d’accès.</value></data>
+  <data name="Preview_Title" xml:space="preserve"><value>Élément</value></data>
+  <data name="Shortcut_Title" xml:space="preserve"><value>Raccourci de l’historique du presse-papiers</value></data>
+  <data name="Shortcut_Reset" xml:space="preserve"><value>Par défaut</value></data>
+  <data name="Shortcut_Prompt" xml:space="preserve"><value>Appuyez sur le nouveau raccourci</value></data>
+  <data name="Shortcut_Hint" xml:space="preserve"><value>Utilisez Ctrl, Alt ou Win avec une lettre, un chiffre, une touche F ou Espace. Win+V est réservé à l’historique du presse-papiers de Windows.</value></data>
+  <data name="About_Versions" xml:space="preserve"><value>Version {0} · moteur {1}</value></data>
+  <data name="AppDescription" xml:space="preserve"><value>Historique du presse-papiers avec extraits, secrets protégés et synchronisation privée.</value></data>
+</root>

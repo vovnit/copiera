@@ -1,0 +1,69 @@
+/* Copiera panel. Colours come from libadwaita named colours so light/dark/high-contrast
+   and accent colours just work. */
+
+.copiera-panel {
+  background: alpha(@window_bg_color, 0.96);
+}
+
+.clip-list {
+  background: none;
+  padding: 4px 12px 14px 12px;
+}
+
+.clip-list > row,
+.clip-list > child {
+  padding: 0 5px;
+  background: none;
+  border-radius: 14px;
+}
+
+.clip-card {
+  border-radius: 14px;
+  padding: 10px 12px;
+  min-width: 220px;
+  min-height: 190px;
+}
+
+.clip-list > row:selected .clip-card,
+.clip-list > child:selected .clip-card {
+  box-shadow: 0 0 0 3px @accent_color;
+}
+
+.clip-card .card-meta {
+  font-size: 0.85em;
+}
+
+.clip-card .card-body {
+  font-size: 0.95em;
+}
+
+.clip-card .card-body.monospace {
+  font-size: 0.85em;
+}
+
+.clip-card .card-host {
+  font-weight: bold;
+}
+
+.clip-card .masked {
+  letter-spacing: 2px;
+  font-size: 1.3em;
+}
+
+.clip-card .shortcut-badge {
+  font-size: 0.8em;
+  padding: 0 6px;
+  border-radius: 6px;
+  background: alpha(currentColor, 0.1);
+}
+
+.filter-chips > togglebutton {
+  padding: 2px 12px;
+  min-height: 28px;
+  border-radius: 9999px;
+}
+
+.filter-chips > togglebutton:checked {
+  background: alpha(@accent_bg_color, 0.18);
+  color: @accent_color;
+}

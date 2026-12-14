@@ -22,3 +22,28 @@ rustc-ice-*.txt
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+
+# Generated UniFFI bindings and native libraries (rebuilt by scripts/*)
+generated/
+apps/apple/CopieraKit/Sources/CopieraCore/CopieraCore.swift
+apps/apple/Frameworks/
+apps/android/core/src/main/jniLibs/
+apps/windows/Copiera.Core/Generated/
+apps/windows/Copiera.Core/runtimes/
+
+# Platform build outputs
+apps/apple/*.xcodeproj
+apps/apple/build/
+apps/apple/CopieraKit/.build/
+apps/apple/*/Info.plist
+apps/apple/*/*.entitlements
+DerivedData/
+.gradle/
+apps/android/**/build/
+apps/android/local.properties
+apps/windows/**/bin/
+apps/windows/**/obj/
+apps/windows/.vs/
+.flatpak-builder/
+*.flatpak
+.DS_Store

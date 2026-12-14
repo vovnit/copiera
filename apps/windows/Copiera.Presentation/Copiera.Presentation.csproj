@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    View models and app logic, independent of WinUI and Win32 so they can be unit-tested on any OS
+    against the real Rust core. Platform features come in through the interfaces in Services.cs.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Copiera.Presentation</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Copiera.Core\Copiera.Core.csproj" />
+    <InternalsVisibleTo Include="Copiera.Presentation.Tests" />
+  </ItemGroup>
+</Project>

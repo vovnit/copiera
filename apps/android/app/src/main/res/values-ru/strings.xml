@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Capture from other apps -->
+    <string name="save_to_copiera">Сохранить в Copiera</string>
+    <string name="tile_label">Сохранить буфер обмена</string>
+    <string name="saved_to_copiera">Сохранено в Copiera</string>
+    <string name="nothing_to_save">Нечего сохранять</string>
+
+    <!-- Navigation -->
+    <string name="tab_history">История</string>
+    <string name="tab_snippets">Шаблоны</string>
+    <string name="tab_settings">Настройки</string>
+
+    <!-- History -->
+    <string name="search_history">Поиск в истории</string>
+    <string name="clear_search">Очистить поиск</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_pinned">Закреплённые</string>
+    <string name="filter_text">Текст</string>
+    <string name="filter_links">Ссылки</string>
+    <string name="filter_code">Код</string>
+    <string name="filter_images">Изображения</string>
+    <string name="filter_files">Файлы</string>
+    <string name="filter_colors">Цвета</string>
+    <string name="filter_sensitive">Конфиденциальные</string>
+    <string name="tip_title">Как сохраняется скопированное</string>
+    <string name="tip_body">Android разрешает читать буфер обмена только открытому приложению, поэтому Copiera сохраняет его каждый раз, когда вы её открываете. В других приложениях используйте «Поделиться» или меню выделения текста («Сохранить в Copiera») либо добавьте кнопку «Сохранить буфер обмена» в быстрые настройки.</string>
+    <string name="got_it">Понятно</string>
+    <string name="add_tile">Добавить в быстрые настройки</string>
+    <string name="add_tile_summary">Сохранять буфер обмена откуда угодно в два касания</string>
+    <string name="empty_history_title">Пока ничего не скопировано</string>
+    <string name="empty_history_body">Скопируйте что-нибудь и вернитесь сюда. Изображения, ссылки и текст, отправленные в Copiera, тоже появятся здесь.</string>
+    <string name="no_results">Ничего не найдено</string>
+    <string name="copied">Скопировано</string>
+    <string name="pinned">Закреплено</string>
+    <string name="locked_hint">Разблокируйте, чтобы скопировать</string>
+    <string name="more_actions">Другие действия</string>
+    <string name="close">Закрыть</string>
+
+    <!-- Card actions -->
+    <string name="action_copy">Копировать</string>
+    <string name="action_copy_plain">Копировать как обычный текст</string>
+    <string name="action_view">Открыть</string>
+    <string name="action_reveal">Показать</string>
+    <string name="action_share">Поделиться</string>
+    <string name="action_pin">Закрепить</string>
+    <string name="action_unpin">Открепить</string>
+    <string name="action_save_snippet">Сохранить как шаблон</string>
+    <string name="action_mark_sensitive">Пометить как конфиденциальное</string>
+    <string name="action_not_sensitive">Не конфиденциальное</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_edit">Изменить</string>
+
+    <!-- Categories -->
+    <string name="category_text">Текст</string>
+    <string name="category_link">Ссылка</string>
+    <string name="category_code">Код</string>
+    <string name="category_color">Цвет</string>
+    <string name="category_email">Эл. почта</string>
+    <string name="category_phone">Телефон</string>
+    <string name="category_image">Изображение</string>
+    <string name="category_file">Файл</string>
+
+    <!-- Sensitive kinds -->
+    <string name="sensitive_concealed">Скрыто приложением</string>
+    <string name="sensitive_password">Пароль</string>
+    <string name="sensitive_card">Банковская карта</string>
+    <string name="sensitive_iban">Банковский счёт</string>
+    <string name="sensitive_private_key">Закрытый ключ</string>
+    <string name="sensitive_token">API-токен</string>
+    <string name="sensitive_jwt">Токен доступа</string>
+    <string name="sensitive_credentials">Учётные данные</string>
+    <string name="sensitive_user">Конфиденциальное</string>
+
+    <!-- Snippets -->
+    <string name="new_snippet">Новый шаблон</string>
+    <string name="edit_snippet">Изменение шаблона</string>
+    <string name="snippet_title">Название</string>
+    <string name="snippet_body">Текст</string>
+    <string name="snippet_keyword">Ключевое слово (необязательно)</string>
+    <string name="snippet_placeholders">Текст может содержать {{date}}, {{time}} и {{clipboard}}</string>
+    <string name="snippet_saved">Сохранено как шаблон</string>
+    <string name="empty_snippets_title">Шаблонов нет</string>
+    <string name="empty_snippets_body">Храните здесь текст, который часто вставляете: адреса, ответы, заготовки. Коснитесь шаблона, чтобы скопировать его.</string>
+
+    <!-- Settings -->
+    <string name="section_capture">Сохранение</string>
+    <string name="section_history">История</string>
+    <string name="section_privacy">Конфиденциальность</string>
+    <string name="section_sync">Синхронизация</string>
+    <string name="section_about">О приложении</string>
+    <string name="capture_on_open">Сохранять буфер обмена при открытии</string>
+    <string name="capture_on_open_summary">Сохраняет скопированное каждый раз, когда Copiera открывается</string>
+    <string name="ignore_concealed">Пропускать скрытое содержимое</string>
+    <string name="ignore_concealed_summary">Не сохранять то, что менеджеры паролей и банковские приложения помечают как конфиденциальное</string>
+    <string name="keep_history">Срок хранения истории</string>
+    <string name="max_items">Максимальное число элементов</string>
+    <string name="clear_history">Очистить историю</string>
+    <string name="clear_history_summary">Закреплённые элементы сохраняются</string>
+    <string name="clear_history_confirm">Очистить историю?</string>
+    <string name="clear_history_body">Все элементы, кроме закреплённых, будут удалены с этого устройства и с синхронизированных устройств.</string>
+    <string name="clear">Очистить</string>
+    <string name="retention_day">1 день</string>
+    <string name="retention_week">1 неделя</string>
+    <string name="retention_month">1 месяц</string>
+    <string name="retention_three_months">3 месяца</string>
+    <string name="retention_year">1 год</string>
+    <string name="retention_forever">Бессрочно</string>
+    <string name="unlimited">Без ограничений</string>
+    <string name="detect_sensitive">Распознавать конфиденциальные данные</string>
+    <string name="detect_sensitive_summary">Скрывать пароли, номера карт, ключи и токены</string>
+    <string name="set_up_passcode">Настроить код-пароль</string>
+    <string name="set_up_passcode_summary">Шифрует конфиденциальные элементы; он понадобится, чтобы их увидеть</string>
+    <string name="passcode_setup_body">Конфиденциальные элементы шифруются этим кодом. Используйте не менее 6 символов. Если вы его забудете, защищённые элементы восстановить не получится.</string>
+    <string name="unprotected_ttl">Срок хранения незащищённых конфиденциальных элементов</string>
+    <string name="change_passcode">Изменить код-пароль</string>
+    <string name="lock_now">Заблокировать сейчас</string>
+    <string name="biometric_unlock">Разблокировка по биометрии</string>
+    <string name="biometric_unlock_summary">Используйте отпечаток пальца или лицо вместо код-пароля</string>
+    <string name="biometric_enable_title">Включить разблокировку по биометрии</string>
+    <string name="auto_lock">Время до автоблокировки</string>
+    <string name="auto_lock_never">Только вручную</string>
+    <string name="reset_passcode">Забыть код-пароль</string>
+    <string name="reset_passcode_summary">Удаляет защищённые элементы и код-пароль</string>
+    <string name="reset_passcode_confirm">Забыть код-пароль?</string>
+    <string name="reset_passcode_body">Защищённые элементы будут удалены навсегда. Остальные элементы сохранятся.</string>
+    <string name="reset">Забыть</string>
+    <string name="current_passcode">Текущий код-пароль</string>
+    <string name="new_passcode">Новый код-пароль</string>
+    <string name="repeat_passcode">Повторите код-пароль</string>
+    <string name="passcodes_differ">Введённые значения не совпадают</string>
+    <string name="passcode_offer_title">Защитите конфиденциальные элементы</string>
+    <string name="not_now">Не сейчас</string>
+
+    <!-- Sync -->
+    <string name="sync_summary">История и шаблоны шифруются на этом устройстве перед отправкой. Используйте одну и ту же парольную фразу синхронизации на всех устройствах.</string>
+    <string name="sync_off">Выключена</string>
+    <string name="sync_webdav">WebDAV</string>
+    <string name="webdav_url">URL папки на сервере</string>
+    <string name="webdav_username">Имя пользователя</string>
+    <string name="webdav_password">Пароль</string>
+    <string name="webdav_password_summary">Хранится в хранилище ключей Android. Для Nextcloud используйте пароль приложения.</string>
+    <string name="sync_now">Синхронизировать сейчас</string>
+    <string name="sync_images">Синхронизировать изображения</string>
+    <string name="sync_sensitive">Синхронизировать конфиденциальные элементы</string>
+    <string name="sync_sensitive_summary">Они остаются под сквозным шифрованием</string>
+    <string name="sync_syncing">Синхронизация…</string>
+    <string name="sync_needs_passphrase">Введите парольную фразу синхронизации, чтобы продолжить</string>
+    <string name="sync_failed">Ошибка синхронизации</string>
+    <string name="sync_last">Последняя синхронизация: %1$s</string>
+    <string name="disconnect">Отключить</string>
+    <string name="disconnect_confirm">Остановить синхронизацию?</string>
+    <string name="disconnect_body">Элементы останутся на этом устройстве и на сервере. Парольная фраза синхронизации будет удалена с этого устройства.</string>
+    <string name="passphrase">Парольная фраза синхронизации</string>
+    <string name="passphrase_repeat">Повторите парольную фразу</string>
+    <string name="passphrase_create">Создайте парольную фразу синхронизации</string>
+    <string name="passphrase_create_body">Она шифрует всё, что Copiera отправляет на сервер. Её нужно будет ввести на других устройствах. Используйте не менее 8 символов; восстановить её невозможно.</string>
+    <string name="passphrase_enter">Введите парольную фразу синхронизации</string>
+    <string name="passphrase_enter_body">На этом сервере уже есть данные Copiera. Введите парольную фразу, которую вы задали на другом устройстве.</string>
+    <string name="continue_action">Продолжить</string>
+    <string name="version">Версия %1$s (ядро %2$s)</string>
+
+    <!-- Unlock -->
+    <string name="unlock_title">Разблокировка конфиденциальных элементов</string>
+    <string name="unlock_body">Введите код-пароль Copiera.</string>
+    <string name="passcode">Код-пароль</string>
+    <string name="unlock">Разблокировать</string>
+    <string name="use_passcode">Ввести код-пароль</string>
+    <string name="use_biometrics">Биометрия</string>
+
+    <!-- Common -->
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+
+    <!-- Errors -->
+    <string name="error_locked">Разблокируйте, чтобы использовать конфиденциальные элементы</string>
+    <string name="error_no_passcode">Сначала настройте код-пароль</string>
+    <string name="error_wrong_passcode">Неверный код-пароль</string>
+    <string name="error_rate_limited">Слишком много попыток. Повторите через %1$d с.</string>
+    <string name="error_weak_passcode">Используйте не менее 6 символов</string>
+    <string name="error_wrong_sync_passphrase">Неверная парольная фраза синхронизации</string>
+    <string name="error_sync_passphrase_required">Введите парольную фразу синхронизации</string>
+    <string name="error_sync_off">Синхронизация выключена</string>
+    <string name="error_network">Не удалось связаться с сервером: %1$s</string>
+    <string name="error_not_found">Этого элемента больше нет</string>
+    <string name="error_biometric_reset">Разблокировка по биометрии выключена, потому что биометрические данные изменились. Введите код-пароль.</string>
+    <string name="error_input_shortcut">Используйте в сочетании клавишу-модификатор</string>
+    <string name="error_input_not_text">Это можно сделать только с текстом</string>
+    <string name="error_input_vault_set_up">Код-пароль уже настроен</string>
+    <string name="error_input_empty_snippet">Введите текст шаблона</string>
+    <string name="error_input_keyword_spaces">Ключевое слово не может содержать пробелы</string>
+    <string name="error_input_keyword_taken">Ключевое слово «%1$s» уже используется в шаблоне «%2$s»</string>
+    <string name="error_input_webdav_url">Введите адрес сервера, который начинается с https://</string>
+    <string name="error_input_unsafe_path">Синхронизированные данные повреждены</string>
+    <string name="error_input_secret_store">Не удалось сохранить секрет в хранилище ключей Android</string>
+
+    <plurals name="passcode_offer_body">
+        <item quantity="one">Copiera скрыла пароль или ключ. Задайте код-пароль, чтобы такие элементы хранились в зашифрованном виде; без него они удаляются через %1$d минуту.</item>
+        <item quantity="few">Copiera скрыла пароль или ключ. Задайте код-пароль, чтобы такие элементы хранились в зашифрованном виде; без него они удаляются через %1$d минуты.</item>
+        <item quantity="many">Copiera скрыла пароль или ключ. Задайте код-пароль, чтобы такие элементы хранились в зашифрованном виде; без него они удаляются через %1$d минут.</item>
+        <item quantity="other">Copiera скрыла пароль или ключ. Задайте код-пароль, чтобы такие элементы хранились в зашифрованном виде; без него они удаляются через %1$d минуты.</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="one">%1$d элемент</item>
+        <item quantity="few">%1$d элемента</item>
+        <item quantity="many">%1$d элементов</item>
+        <item quantity="other">%1$d элемента</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%1$d минута</item>
+        <item quantity="few">%1$d минуты</item>
+        <item quantity="many">%1$d минут</item>
+        <item quantity="other">%1$d минуты</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">%1$d час</item>
+        <item quantity="few">%1$d часа</item>
+        <item quantity="many">%1$d часов</item>
+        <item quantity="other">%1$d часа</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%1$d день</item>
+        <item quantity="few">%1$d дня</item>
+        <item quantity="many">%1$d дней</item>
+        <item quantity="other">%1$d дня</item>
+    </plurals>
+    <plurals name="more_files">
+        <item quantity="one">ещё %1$d</item>
+        <item quantity="few">ещё %1$d</item>
+        <item quantity="many">ещё %1$d</item>
+        <item quantity="other">ещё %1$d</item>
+    </plurals>
+</resources>

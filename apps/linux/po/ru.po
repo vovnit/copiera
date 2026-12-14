@@ -1,0 +1,936 @@
+# Russian translation of Copiera's Linux app.
+# Generated from the strings marked with tr(), n_(), trn() and trc() in src/.
+msgid ""
+msgstr ""
+"Project-Id-Version: copiera-linux\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/card.rs:27 src/panel.rs:32
+msgid "Text"
+msgstr "Текст"
+
+#: src/card.rs:28
+msgid "Link"
+msgstr "Ссылка"
+
+#: src/card.rs:29 src/panel.rs:34
+msgid "Code"
+msgstr "Код"
+
+#: src/card.rs:30
+msgid "Color"
+msgstr "Цвет"
+
+#: src/card.rs:31
+msgid "Email"
+msgstr "Эл. почта"
+
+#: src/card.rs:32
+msgid "Phone number"
+msgstr "Номер телефона"
+
+#: src/card.rs:33
+msgid "Image"
+msgstr "Изображение"
+
+#: src/card.rs:34
+msgid "File"
+msgstr "Файл"
+
+#: src/card.rs:40
+msgid "Password"
+msgstr "Пароль"
+
+#: src/card.rs:41
+msgid "Possible password"
+msgstr "Возможно, пароль"
+
+#: src/card.rs:42
+msgid "Payment card"
+msgstr "Банковская карта"
+
+#: src/card.rs:43
+msgid "Bank account"
+msgstr "Банковский счёт"
+
+#: src/card.rs:44
+msgid "Private key"
+msgstr "Закрытый ключ"
+
+#: src/card.rs:45
+msgid "API token"
+msgstr "API-токен"
+
+#: src/card.rs:46
+msgid "Access token"
+msgstr "Токен доступа"
+
+#: src/card.rs:47
+msgid "Credentials"
+msgstr "Учётные данные"
+
+#. TRANSLATORS: the kind of a sensitive item, shown on its card, singular.
+#: src/card.rs:49
+msgctxt "item kind"
+msgid "Sensitive"
+msgstr "Конфиденциальное"
+
+#: src/card.rs:57
+msgid "now"
+msgstr "только что"
+
+#. TRANSLATORS: short relative times on cards: minutes, hours, days and weeks ago.
+#: src/card.rs:59
+msgid "{n} min"
+msgstr "{n} мин"
+
+#: src/card.rs:60
+msgid "{n} h"
+msgstr "{n} ч"
+
+#: src/card.rs:61
+msgid "{n} d"
+msgstr "{n} д"
+
+#: src/card.rs:62
+msgid "{n} wk"
+msgstr "{n} нед."
+
+#: src/card.rs:129
+msgid "Locked — passcode required"
+msgstr "Заблокировано — нужен код-пароль"
+
+#: src/card.rs:183
+msgid "+{n} more"
+msgid_plural "+{n} more"
+msgstr[0] "ещё {n}"
+msgstr[1] "ещё {n}"
+msgstr[2] "ещё {n}"
+
+#: src/card.rs:201 src/card.rs:230
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} файл"
+msgstr[1] "{n} файла"
+msgstr[2] "{n} файлов"
+
+#: src/card.rs:202
+msgid "{n} character"
+msgid_plural "{n} characters"
+msgstr[0] "{n} символ"
+msgstr[1] "{n} символа"
+msgstr[2] "{n} символов"
+
+#: src/card.rs:225
+msgid "{kind}, hidden"
+msgstr "{kind}, содержимое скрыто"
+
+#: src/card.rs:227
+msgid "Image, {width} by {height} pixels"
+msgstr "Изображение, {width} на {height} пикселей"
+
+#: src/card.rs:231
+msgid "{category}: {preview}"
+msgstr "{category}: {preview}"
+
+#: src/card.rs:236
+msgid ", from {app}"
+msgstr ", из приложения {app}"
+
+#: src/card.rs:237
+msgid ", pinned"
+msgstr ", закреплено"
+
+#: src/errors.rs:9
+msgid "This item no longer exists"
+msgstr "Этого элемента больше нет"
+
+#: src/errors.rs:11
+msgid "Set up a passcode first"
+msgstr "Сначала настройте код-пароль"
+
+#: src/errors.rs:12
+msgid "Unlock sensitive items first"
+msgstr "Сначала разблокируйте конфиденциальные элементы"
+
+#: src/errors.rs:13
+msgid "Wrong passcode"
+msgstr "Неверный код-пароль"
+
+#: src/errors.rs:15
+msgid "Too many attempts. Try again in {n} second."
+msgid_plural "Too many attempts. Try again in {n} seconds."
+msgstr[0] "Слишком много попыток. Повторите через {n} секунду."
+msgstr[1] "Слишком много попыток. Повторите через {n} секунды."
+msgstr[2] "Слишком много попыток. Повторите через {n} секунд."
+
+#: src/errors.rs:17
+msgid "Use at least 6 characters"
+msgstr "Используйте не менее 6 символов"
+
+#: src/errors.rs:18
+msgid "Sync is off"
+msgstr "Синхронизация выключена"
+
+#: src/errors.rs:19
+msgid "Enter your sync passphrase to continue"
+msgstr "Введите парольную фразу синхронизации, чтобы продолжить"
+
+#: src/errors.rs:20
+msgid "Wrong sync passphrase"
+msgstr "Неверная парольная фраза синхронизации"
+
+#: src/errors.rs:21
+msgid "Couldn’t reach the server: {reason}"
+msgstr "Не удалось связаться с сервером: {reason}"
+
+#: src/errors.rs:22
+msgid "Quick unlock was reset. Use your passcode."
+msgstr "Быстрая разблокировка сброшена. Введите код-пароль."
+
+#: src/errors.rs:29
+msgid "Use Ctrl, Alt or Super with a key"
+msgstr "Используйте Ctrl, Alt или Super вместе с клавишей"
+
+#: src/errors.rs:30
+msgid "Only text items can do this"
+msgstr "Это можно сделать только с текстом"
+
+#: src/errors.rs:31
+msgid "A passcode is already set up"
+msgstr "Код-пароль уже настроен"
+
+#: src/errors.rs:32
+msgid "Enter the snippet text"
+msgstr "Введите текст шаблона"
+
+#: src/errors.rs:33
+msgid "Keywords can’t contain spaces"
+msgstr "Ключевое слово не может содержать пробелы"
+
+#: src/errors.rs:34
+msgid "The keyword “{keyword}” is already used by “{snippet}”"
+msgstr "Ключевое слово «{keyword}» уже используется в шаблоне «{snippet}»"
+
+#: src/errors.rs:37
+msgid "Enter a server address that starts with https://"
+msgstr "Введите адрес сервера, который начинается с https://"
+
+#: src/errors.rs:38
+msgid "The synced data is damaged"
+msgstr "Синхронизированные данные повреждены"
+
+#: src/errors.rs:39
+msgid "The keyring couldn’t store the secret"
+msgstr "Связке ключей не удалось сохранить секрет"
+
+#: src/hotkey.rs:165
+msgid "Show clipboard history"
+msgstr "Показать историю буфера обмена"
+
+#: src/main.rs:89
+msgid "Show or hide the clipboard panel"
+msgstr "Показать или скрыть панель буфера обмена"
+
+#: src/main.rs:97
+msgid "Open preferences"
+msgstr "Открыть настройки"
+
+#: src/main.rs:105
+msgid "Start without showing the panel"
+msgstr "Запустить, не показывая панель"
+
+#: src/panel.rs:30
+msgid "All"
+msgstr "Все"
+
+#: src/panel.rs:31
+msgid "Pinned"
+msgstr "Закреплённые"
+
+#: src/panel.rs:33
+msgid "Links"
+msgstr "Ссылки"
+
+#: src/panel.rs:35
+msgid "Images"
+msgstr "Изображения"
+
+#: src/panel.rs:36
+msgid "Files"
+msgstr "Файлы"
+
+#: src/panel.rs:37
+msgid "Colors"
+msgstr "Цвета"
+
+#: src/panel.rs:38
+msgid "Sensitive"
+msgstr "Конфиденциальные"
+
+#: src/panel.rs:89
+msgid "Search clipboard history"
+msgstr "Поиск в истории"
+
+#: src/panel.rs:111 src/prefs.rs:263
+msgid "History"
+msgstr "История"
+
+#: src/panel.rs:116 src/prefs.rs:73 src/prefs.rs:822
+msgid "Snippets"
+msgstr "Шаблоны"
+
+#: src/panel.rs:123
+msgid "Preferences"
+msgstr "Настройки"
+
+#: src/panel.rs:124
+msgid "Pause Capture"
+msgstr "Приостановить сохранение"
+
+#: src/panel.rs:125
+msgid "Lock Vault"
+msgstr "Заблокировать конфиденциальные элементы"
+
+#: src/panel.rs:127
+msgid "Clear History…"
+msgstr "Очистить историю…"
+
+#: src/panel.rs:128
+msgid "Quit"
+msgstr "Выйти"
+
+#: src/panel.rs:133
+msgid "Menu"
+msgstr "Меню"
+
+#: src/panel.rs:160 src/panel.rs:349
+msgid "Nothing here yet"
+msgstr "Пока ничего нет"
+
+#: src/panel.rs:161 src/panel.rs:353
+msgid "Copy something and it will appear here."
+msgstr "Скопируйте что-нибудь, и оно появится здесь."
+
+#: src/panel.rs:349
+msgid "No matches"
+msgstr "Ничего не найдено"
+
+#: src/panel.rs:351
+msgid "Try another search or filter."
+msgstr "Попробуйте другой запрос или фильтр."
+
+#: src/panel.rs:446
+msgid "Unlock Sensitive Items"
+msgstr "Разблокировка конфиденциальных элементов"
+
+#: src/panel.rs:447
+msgid "Enter your Copiera passcode to view or paste this item."
+msgstr "Введите код-пароль Copiera, чтобы просмотреть или вставить этот элемент."
+
+#: src/panel.rs:452 src/panel.rs:596 src/prefs.rs:315 src/prefs.rs:478 src/prefs.rs:522 src/prefs.rs:723 src/prefs.rs:798 src/prefs.rs:986
+msgid "Cancel"
+msgstr "Отмена"
+
+#: src/panel.rs:452
+msgid "Unlock"
+msgstr "Разблокировать"
+
+#: src/panel.rs:474
+msgid "Unlock failed"
+msgstr "Не удалось разблокировать"
+
+#: src/panel.rs:570
+msgid "Saved snippet “{title}”"
+msgstr "Шаблон «{title}» сохранён"
+
+#: src/panel.rs:571
+msgid "Unlock the vault first"
+msgstr "Сначала разблокируйте конфиденциальные элементы"
+
+#: src/panel.rs:582
+msgid "Vault locked"
+msgstr "Конфиденциальные элементы заблокированы"
+
+#: src/panel.rs:592 src/prefs.rs:312
+msgid "Clear History?"
+msgstr "Очистить историю?"
+
+#: src/panel.rs:593
+msgid "All items except pinned ones will be deleted on every synced device."
+msgstr "Все элементы, кроме закреплённых, будут удалены на всех синхронизированных устройствах."
+
+#: src/panel.rs:596 src/prefs.rs:315
+msgid "Clear"
+msgstr "Очистить"
+
+#: src/panel.rs:618
+msgid "Paste"
+msgstr "Вставить"
+
+#: src/panel.rs:619
+msgid "Paste as Plain Text"
+msgstr "Вставить как обычный текст"
+
+#: src/panel.rs:621
+msgid "Unpin"
+msgstr "Открепить"
+
+#: src/panel.rs:621
+msgid "Pin"
+msgstr "Закрепить"
+
+#: src/panel.rs:623
+msgid "Mark as Not Sensitive"
+msgstr "Снять пометку конфиденциальности"
+
+#: src/panel.rs:623
+msgid "Mark as Sensitive"
+msgstr "Пометить как конфиденциальное"
+
+#: src/panel.rs:626
+msgid "Save as Snippet"
+msgstr "Сохранить как шаблон"
+
+#: src/panel.rs:629 src/prefs.rs:922
+msgid "Delete"
+msgstr "Удалить"
+
+#: src/prefs.rs:15
+msgid "1 Day"
+msgstr "1 день"
+
+#: src/prefs.rs:16
+msgid "1 Week"
+msgstr "1 неделя"
+
+#: src/prefs.rs:17
+msgid "1 Month"
+msgstr "1 месяц"
+
+#: src/prefs.rs:18
+msgid "3 Months"
+msgstr "3 месяца"
+
+#: src/prefs.rs:19
+msgid "1 Year"
+msgstr "1 год"
+
+#: src/prefs.rs:20
+msgid "Forever"
+msgstr "Бессрочно"
+
+#: src/prefs.rs:25 src/prefs.rs:741
+msgid "Off"
+msgstr "Выключена"
+
+#: src/prefs.rs:25 src/prefs.rs:621
+msgid "Folder"
+msgstr "Папка"
+
+#: src/prefs.rs:64
+msgid "Passcode"
+msgstr "Код-пароль"
+
+#: src/prefs.rs:65
+msgid "Detected passwords, keys and card numbers are encrypted. Viewing or pasting them needs your passcode."
+msgstr "Обнаруженные пароли, ключи и номера карт шифруются. Чтобы просмотреть или вставить их, нужен код-пароль."
+
+#: src/prefs.rs:70
+msgid "Status"
+msgstr "Состояние"
+
+#: src/prefs.rs:71
+msgid "Sync Now"
+msgstr "Синхронизировать сейчас"
+
+#: src/prefs.rs:74
+msgid "Reusable text. Placeholders: {{date}}, {{time}}, {{clipboard}}, {{cursor}}."
+msgstr "Текст для повторного использования. Подстановки: {{date}}, {{time}}, {{clipboard}}, {{cursor}}."
+
+#: src/prefs.rs:150
+msgid "General"
+msgstr "Общие"
+
+#: src/prefs.rs:155
+msgid "Save Clipboard History"
+msgstr "Сохранять историю буфера обмена"
+
+#: src/prefs.rs:156
+msgid "Copied items are saved automatically"
+msgstr "Скопированное сохраняется автоматически"
+
+#: src/prefs.rs:162
+msgid "Shortcut"
+msgstr "Сочетание клавиш"
+
+#: src/prefs.rs:166
+msgid "Pasting"
+msgstr "Вставка"
+
+#: src/prefs.rs:169
+msgid "Paste Directly"
+msgstr "Вставлять сразу"
+
+#: src/prefs.rs:170
+msgid "Insert the chosen item into the previous app. Otherwise it is only copied"
+msgstr "Вставлять выбранный элемент в предыдущее приложение. Иначе он только копируется"
+
+#: src/prefs.rs:176
+msgid "Insert the chosen item into the previous app (X11 only — on Wayland press Ctrl+V)"
+msgstr "Вставлять выбранный элемент в предыдущее приложение (только X11 — в Wayland нажмите Ctrl+V)"
+
+#: src/prefs.rs:181
+msgctxt "setting"
+msgid "Paste as Plain Text"
+msgstr "Вставлять как обычный текст"
+
+#: src/prefs.rs:182
+msgid "Strip formatting by default. Shift+Enter does the opposite"
+msgstr "По умолчанию без форматирования. Shift+Enter — наоборот"
+
+#: src/prefs.rs:188
+msgid "Startup"
+msgstr "Запуск"
+
+#: src/prefs.rs:190
+msgid "Launch at Login"
+msgstr "Запускать при входе в систему"
+
+#: src/prefs.rs:191
+msgid "Keep history even before you open Copiera"
+msgstr "Сохранять историю ещё до того, как вы откроете Copiera"
+
+#: src/prefs.rs:204
+msgid "The system did not allow running in the background"
+msgstr "Система не разрешила работу в фоновом режиме"
+
+#: src/prefs.rs:217
+msgid "Show Clipboard History"
+msgstr "Показать историю буфера обмена"
+
+#: src/prefs.rs:221
+msgid "Managed by your desktop"
+msgstr "Управляется окружением рабочего стола"
+
+#: src/prefs.rs:222
+msgid "Not set"
+msgstr "Не задано"
+
+#: src/prefs.rs:225
+msgid "Change…"
+msgstr "Изменить…"
+
+#: src/prefs.rs:240
+msgid "Add a custom shortcut in system settings with the command “copiera --toggle”"
+msgstr "Добавьте своё сочетание клавиш в системных настройках с командой «copiera --toggle»"
+
+#: src/prefs.rs:243
+msgid "Copy Command"
+msgstr "Копировать команду"
+
+#: src/prefs.rs:250
+msgid "Command copied"
+msgstr "Команда скопирована"
+
+#: src/prefs.rs:265
+msgid "Keep History"
+msgstr "Хранение истории"
+
+#: src/prefs.rs:266
+msgid "Pinned items are kept forever"
+msgstr "Закреплённые элементы хранятся всегда"
+
+#: src/prefs.rs:271
+msgid "Delete Items Older Than"
+msgstr "Срок хранения"
+
+#: src/prefs.rs:283
+msgid "Maximum Items"
+msgstr "Максимальное число элементов"
+
+#: src/prefs.rs:284
+msgid "Oldest unpinned items are removed first"
+msgstr "Сначала удаляются самые старые незакреплённые элементы"
+
+#: src/prefs.rs:291
+msgid "Largest Image"
+msgstr "Максимальный размер изображения"
+
+#: src/prefs.rs:292
+msgid "Megabytes"
+msgstr "В мегабайтах"
+
+#: src/prefs.rs:301
+msgid "Clear History"
+msgstr "Очистить историю"
+
+#: src/prefs.rs:302
+msgid "Delete every item except pinned ones"
+msgstr "Удалить все элементы, кроме закреплённых"
+
+#: src/prefs.rs:305
+msgid "Clear…"
+msgstr "Очистить…"
+
+#: src/prefs.rs:313
+msgid "Unpinned items will be deleted on every synced device."
+msgstr "Незакреплённые элементы будут удалены на всех синхронизированных устройствах."
+
+#: src/prefs.rs:319
+msgid "Deleted {n} item"
+msgid_plural "Deleted {n} items"
+msgstr[0] "Удалён {n} элемент"
+msgstr[1] "Удалено {n} элемента"
+msgstr[2] "Удалено {n} элементов"
+
+#: src/prefs.rs:334
+msgid "Privacy"
+msgstr "Защита данных"
+
+#: src/prefs.rs:336
+msgid "Sensitive Content"
+msgstr "Конфиденциальные данные"
+
+#: src/prefs.rs:339
+msgid "Skip Passwords From Password Managers"
+msgstr "Пропускать пароли из менеджеров паролей"
+
+#: src/prefs.rs:340
+msgid "Items marked as concealed are never saved"
+msgstr "Элементы, помеченные как скрытые, никогда не сохраняются"
+
+#: src/prefs.rs:346
+msgid "Skip Transient Items"
+msgstr "Пропускать временные элементы"
+
+#: src/prefs.rs:347
+msgid "Items apps mark as temporary"
+msgstr "Элементы, которые приложения помечают как временные"
+
+#: src/prefs.rs:353
+msgid "Detect Sensitive Content"
+msgstr "Распознавать конфиденциальные данные"
+
+#: src/prefs.rs:354
+msgid "Recognize passwords, keys, tokens, card and bank numbers and hide them"
+msgstr "Распознавать и скрывать пароли, ключи, токены, номера карт и банковских счетов"
+
+#: src/prefs.rs:360
+msgid "Forget Unprotected Secrets After"
+msgstr "Срок хранения незащищённых секретов"
+
+#: src/prefs.rs:361
+msgid "Minutes. Applies while no passcode is set"
+msgstr "В минутах. Действует, пока не задан код-пароль"
+
+#: src/prefs.rs:387 src/prefs.rs:472
+msgid "Set Up Passcode"
+msgstr "Настроить код-пароль"
+
+#: src/prefs.rs:388
+msgid "Required to keep sensitive items longer than an hour"
+msgstr "Нужен, чтобы хранить конфиденциальные элементы дольше часа"
+
+#: src/prefs.rs:399
+msgid "Locked"
+msgstr "Заблокировано"
+
+#: src/prefs.rs:399
+msgid "Unlocked"
+msgstr "Разблокировано"
+
+#: src/prefs.rs:401
+msgid "Sensitive items stay hidden until you enter your passcode"
+msgstr "Конфиденциальные элементы скрыты, пока вы не введёте код-пароль"
+
+#: src/prefs.rs:403
+msgid "Sensitive items can be viewed and pasted"
+msgstr "Конфиденциальные элементы можно просматривать и вставлять"
+
+#: src/prefs.rs:412
+msgid "Lock Now"
+msgstr "Заблокировать сейчас"
+
+#: src/prefs.rs:421
+msgid "Lock Automatically After"
+msgstr "Время до автоблокировки"
+
+#: src/prefs.rs:422
+msgid "Minutes of inactivity"
+msgstr "Минуты бездействия"
+
+#: src/prefs.rs:429 src/prefs.rs:472
+msgid "Change Passcode"
+msgstr "Изменить код-пароль"
+
+#: src/prefs.rs:436
+msgid "Forgot Passcode"
+msgstr "Забыли код-пароль?"
+
+#: src/prefs.rs:437
+msgid "Deletes all protected items. They cannot be recovered"
+msgstr "Удаляет все защищённые элементы. Восстановить их невозможно"
+
+#: src/prefs.rs:455
+msgid "Current passcode"
+msgstr "Текущий код-пароль"
+
+#: src/prefs.rs:458
+msgid "New passcode (6+ characters)"
+msgstr "Новый код-пароль (не менее 6 символов)"
+
+#: src/prefs.rs:462
+msgid "Repeat new passcode"
+msgstr "Повторите новый код-пароль"
+
+#: src/prefs.rs:473
+msgid "There is no way to recover a forgotten passcode. Protected items would have to be deleted."
+msgstr "Забытый код-пароль невозможно восстановить. Защищённые элементы придётся удалить."
+
+#: src/prefs.rs:478 src/prefs.rs:914
+msgid "Save"
+msgstr "Сохранить"
+
+#: src/prefs.rs:505
+msgid "Passcode saved"
+msgstr "Код-пароль сохранён"
+
+#: src/prefs.rs:507
+msgid "Something went wrong"
+msgstr "Что-то пошло не так"
+
+#: src/prefs.rs:517
+msgid "Delete Protected Items?"
+msgstr "Удалить защищённые элементы?"
+
+#: src/prefs.rs:518
+msgid "Your passcode will be removed and every protected item deleted on all synced devices. This cannot be undone."
+msgstr "Код-пароль будет удалён, а все защищённые элементы — удалены на всех синхронизированных устройствах. Это действие нельзя отменить."
+
+#: src/prefs.rs:522
+msgid "Delete and Reset"
+msgstr "Удалить и сбросить"
+
+#: src/prefs.rs:527
+msgid "Deleted {n} protected item"
+msgid_plural "Deleted {n} protected items"
+msgstr[0] "Удалён {n} защищённый элемент"
+msgstr[1] "Удалено {n} защищённых элемента"
+msgstr[2] "Удалено {n} защищённых элементов"
+
+#: src/prefs.rs:537
+msgid "Ignored Apps"
+msgstr "Игнорируемые приложения"
+
+#: src/prefs.rs:538
+msgid "Nothing copied in these apps is saved. Use the process or window class name"
+msgstr "Скопированное в этих приложениях не сохраняется. Укажите имя процесса или класс окна"
+
+#: src/prefs.rs:552
+msgid "Remove"
+msgstr "Удалить"
+
+#: src/prefs.rs:566
+msgid "Add App"
+msgstr "Добавить приложение"
+
+#: src/prefs.rs:587
+msgid "Sync"
+msgstr "Синхронизация"
+
+#: src/prefs.rs:590
+msgid "Sync Between Devices"
+msgstr "Синхронизация между устройствами"
+
+#: src/prefs.rs:591
+msgid "Everything is end-to-end encrypted with your sync passphrase before it leaves this device"
+msgstr "Всё шифруется парольной фразой синхронизации со сквозным шифрованием до того, как покинет это устройство"
+
+#: src/prefs.rs:596
+msgid "Sync With"
+msgstr "Синхронизировать через"
+
+#: src/prefs.rs:601
+msgid "WebDAV Server"
+msgstr "Сервер WebDAV"
+
+#: src/prefs.rs:602
+msgid "Nextcloud, ownCloud, Synology, Fastmail, Koofr, Yandex Disk and others"
+msgstr "Nextcloud, ownCloud, Synology, Fastmail, Koofr, Яндекс Диск и другие"
+
+#: src/prefs.rs:605
+msgid "Server Address"
+msgstr "Адрес сервера"
+
+#: src/prefs.rs:611
+msgid "Username"
+msgstr "Имя пользователя"
+
+#: src/prefs.rs:615
+msgid "App Password"
+msgstr "Пароль приложения"
+
+#: src/prefs.rs:622
+msgid "A folder kept in sync by another app, such as Syncthing or the Nextcloud client"
+msgstr "Папка, которую синхронизирует другое приложение, например Syncthing или клиент Nextcloud"
+
+#: src/prefs.rs:625
+msgid "Location"
+msgstr "Расположение"
+
+#: src/prefs.rs:626
+msgid "Not chosen"
+msgstr "Не выбрано"
+
+#: src/prefs.rs:632
+msgid "Options"
+msgstr "Параметры"
+
+#: src/prefs.rs:633
+msgid "Sync Images"
+msgstr "Синхронизировать изображения"
+
+#: src/prefs.rs:636
+msgid "Sync Sensitive Items"
+msgstr "Синхронизировать конфиденциальные элементы"
+
+#: src/prefs.rs:637
+msgid "They stay encrypted with your passcode"
+msgstr "Они остаются зашифрованными вашим код-паролем"
+
+#: src/prefs.rs:643
+msgid "Sync Every"
+msgstr "Интервал синхронизации"
+
+#: src/prefs.rs:644
+msgid "Minutes"
+msgstr "В минутах"
+
+#: src/prefs.rs:654
+msgid "Disconnect This Device"
+msgstr "Отключить это устройство"
+
+#: src/prefs.rs:655
+msgid "Stops syncing and forgets the passphrase. Synced data stays on the server"
+msgstr "Останавливает синхронизацию и забывает парольную фразу. Синхронизированные данные остаются на сервере"
+
+#: src/prefs.rs:696
+msgid "Password saved to your keyring"
+msgstr "Пароль сохранён в связке ключей"
+
+#: src/prefs.rs:703
+msgid "Choose Sync Folder"
+msgstr "Выбор папки синхронизации"
+
+#: src/prefs.rs:720
+msgid "Disconnect This Device?"
+msgstr "Отключить это устройство?"
+
+#: src/prefs.rs:721
+msgid "You will need the sync passphrase to connect again."
+msgstr "Чтобы подключиться снова, понадобится парольная фраза синхронизации."
+
+#: src/prefs.rs:723
+msgid "Disconnect"
+msgstr "Отключить"
+
+#: src/prefs.rs:742
+msgid "Syncing…"
+msgstr "Синхронизация…"
+
+#: src/prefs.rs:743
+msgid "Passphrase needed"
+msgstr "Нужна парольная фраза"
+
+#: src/prefs.rs:745
+msgid "Failed: {error}"
+msgstr "Ошибка: {error}"
+
+#: src/prefs.rs:748
+msgid "Up to date · synced {time}"
+msgstr "Актуально · синхронизировано: {time}"
+
+#: src/prefs.rs:749
+msgid "Ready"
+msgstr "Готово"
+
+#: src/prefs.rs:785
+msgid "Sync passphrase"
+msgstr "Парольная фраза синхронизации"
+
+#: src/prefs.rs:788
+msgid "Create a Sync Passphrase"
+msgstr "Создание парольной фразы синхронизации"
+
+#: src/prefs.rs:788
+msgid "Enter Your Sync Passphrase"
+msgstr "Введите парольную фразу синхронизации"
+
+#: src/prefs.rs:790
+msgid "It encrypts your history before upload. You will enter it once on each device. Use at least 8 characters and keep it safe: it cannot be recovered."
+msgstr "Она шифрует историю перед отправкой. Её нужно ввести один раз на каждом устройстве. Используйте не менее 8 символов и храните её в надёжном месте: восстановить её невозможно."
+
+#: src/prefs.rs:792
+msgid "This server already has Copiera data. Enter the passphrase you chose on your other device."
+msgstr "На этом сервере уже есть данные Copiera. Введите парольную фразу, которую вы задали на другом устройстве."
+
+#: src/prefs.rs:798
+msgid "Create"
+msgstr "Создать"
+
+#: src/prefs.rs:798
+msgid "Connect"
+msgstr "Подключить"
+
+#: src/prefs.rs:825 src/prefs.rs:918
+msgid "New Snippet"
+msgstr "Новый шаблон"
+
+#: src/prefs.rs:845
+msgid "No snippets yet"
+msgstr "Шаблонов пока нет"
+
+#: src/prefs.rs:846
+msgid "Create one here, or right-click a history item → Save as Snippet"
+msgstr "Создайте шаблон здесь или щёлкните элемент истории правой кнопкой → «Сохранить как шаблон»"
+
+#: src/prefs.rs:875
+msgid "Title"
+msgstr "Название"
+
+#: src/prefs.rs:879
+msgid "Keyword (optional)"
+msgstr "Ключевое слово (необязательно)"
+
+#: src/prefs.rs:883
+msgid "Folder (optional)"
+msgstr "Папка (необязательно)"
+
+#: src/prefs.rs:918
+msgid "Edit Snippet"
+msgstr "Изменение шаблона"
+
+#: src/prefs.rs:983
+msgid "Press the New Shortcut"
+msgstr "Нажмите новое сочетание клавиш"
+
+#: src/prefs.rs:984
+msgid "Use at least one of Ctrl, Alt or Super. Press Esc to cancel."
+msgstr "Используйте хотя бы одну из клавиш Ctrl, Alt или Super. Нажмите Esc, чтобы отменить."
+
+#: src/prefs.rs:1033
+msgid "Save clipboard history from the moment you log in"
+msgstr "Сохранять историю буфера обмена сразу после входа в систему"
+
+#: src/x11.rs:368
+msgid "This key is not on the keyboard"
+msgstr "Этой клавиши нет на клавиатуре"
+
+#: src/x11.rs:389
+msgid "Another application already uses this shortcut"
+msgstr "Это сочетание клавиш уже использует другое приложение"
